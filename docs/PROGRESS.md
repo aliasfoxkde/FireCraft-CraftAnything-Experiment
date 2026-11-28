@@ -27,6 +27,11 @@ Newest first.
   `javascript:` URIs, `formaction`, and unapproved attributes. A fresh requirements-hash install,
   both tests, and a 75-page docs build passed. The alert state will be rechecked after pushing this
   update. Bleach announced that it is unmaintained, so replacement is tracked as task 52.1.
+- Managed Aegis job `9257a1e8-fece-423b-ae3d-0c913f24eb15` exited 3; the host truncated its
+  whole-repository report at 16 MiB. I parsed 24,130 complete records before truncation and found
+  none against the 29 changed paths, but those severity counts are partial and the scan is not
+  clean. Raw match details were not copied. GitForge API/scheduler/Git HTTP health endpoints returned
+  healthy/OK; its FireCraft pipeline is configured, but no exact-head run has completed yet.
 - Scope is intentionally explicit: other tool groups, native Windows/macOS input, and full toolset
   parity remain task 51.2. This is not a blanket claim that all tools or Fireworks CS6 parity are
   complete.
