@@ -59,14 +59,15 @@ The browser interaction sequence against the exact local WASM build was:
 
 ### Browser clipboard image paste
 
-In the same local WASM build, Chromium's Clipboard API wrote a valid 64×64 PNG to the system
-clipboard. With the canvas focused, Ctrl+V inserted and selected a `Pasted Bitmap (64×64)` object;
-the Layers panel and status bar both showed the inserted bitmap. No page errors were observed.
-This verifies the browser clipboard event path on Fedora Chromium only; it does not cover native
-desktop clipboard bridges, other browsers, or clipboard permissions on deployed origins.
+In the same local WASM build, Chromium's Clipboard API wrote the repository's actual `app/favicon.png`
+(14,007 bytes) to the system clipboard. With the canvas focused, Ctrl+V inserted and selected a
+`Pasted Bitmap (128×128)` object; the Layers panel and status bar both showed the inserted bitmap.
+The event exposed one clipboard file with type `Files`; no page errors were observed. This verifies
+the browser clipboard event path on Fedora Chromium only; it does not cover native desktop clipboard
+bridges, other browsers, or clipboard permissions on deployed origins.
 
-- [Clipboard image pasted and selected on canvas](evidence/clipboard-image-paste-2026-11-28.png)
-- Screenshot SHA-256: `c97e0aaba6b9b7167485f1b817722e11b9b173069e2b09dadadbb9c0f68b9758`
+- [Clipboard image pasted and selected on canvas](evidence/clipboard-image-paste-v0.3.10.png)
+- Screenshot SHA-256: `d66fee70fef004a89a202931ed2cce289ad177a1f259595fc4c68353b7c413aa`
 - WASM bundle SHA-256: `fa811548ce93ecbe2075582c80c369783ecbbeb237e21af02e006af00fd3c005`
 
 Screenshot SHA-256 values:
