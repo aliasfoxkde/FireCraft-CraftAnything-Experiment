@@ -57,6 +57,20 @@ The browser interaction sequence against the exact local WASM build was:
 - [Compact Auto Shapes center selects](evidence/tool-hit-area-2026-11-28/compact-shape-center-selects.png)
 - [Compact Auto Shapes flyout](evidence/tool-hit-area-2026-11-28/compact-auto-shapes-flyout.png)
 
+## Additional path and custom-star visual check
+
+On the same exact v0.3.10 candidate bundle, I created and closed a three-anchor Pen path, switched
+to Subselection, dragged an anchor, and used undo/redo. The path stayed filled and coherent. I also
+opened the labeled Auto Shapes flyout, selected Star, and drew a five-point star. Its visible edges
+were the expected alternating polygon edges; no extra spokes to the points appeared in this
+scenario. This does **not** prove general path correctness or resolve the reported intermittent
+artifact; curve handles are not implemented in the current `Shape::Path` model, and more path
+operations and shape sizes still need coverage.
+
+- [Created five-point star on v0.3.10 candidate](evidence/v0.3.10-candidate/star-created.png),
+  SHA-256 `1ce17369630376e1947537aebe29bfeeea5cd681b336242d46abe1f02e57515e`.
+- Closed path and edited-anchor screenshots are linked above and carry the same WASM bundle hash.
+
 ### Browser clipboard image paste
 
 In the same local WASM build, Chromium's Clipboard API wrote the repository's actual `app/favicon.png`
