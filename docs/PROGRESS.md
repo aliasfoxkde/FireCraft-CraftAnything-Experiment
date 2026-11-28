@@ -1458,3 +1458,13 @@ unverified. Do not restate the plan; link it.
   nested worktrees or their build caches. Checked the root's `.worktrees/.audit/decisions.tsv` and
   confirmed both rows are already represented in the tracked decision log with corrected timestamps;
   no duplicate rows were copied and no nested worktree contents were removed.
+# 2026-11-28 — Tools active-controls browser pass
+
+- Built the exact `551afbe6c47fb47b9e55cc8a055cfd315f9b93e8` WASM source locally and exercised
+  Pointer, Auto Shapes flyout, Polygon controls, Star controls, and star drawing in headed Chromium.
+- Confirmed Polygon/Star-specific settings only appear for the matching active tool. A five-point
+  Star rendered without stray spokes and appeared in Layers and object Properties.
+- At 800×600, the left rail remained scrollable; active shape controls required scrolling to reach.
+  Other tool groups, more resize boundaries, and native desktop interactions remain open.
+- Added exact build hash, screenshots, console notes, and scope limits in
+  [the browser receipt](testing/browser-tools-active-controls-2026-11-28.md).
