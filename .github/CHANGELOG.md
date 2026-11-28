@@ -2,7 +2,15 @@
 
 All notable changes to **FireCraft** are documented in this file.
 
-## [Unreleased]
+## [0.3.10] — 2026-11-28
+
+### Fixed
+- Keep grouped-tool center clicks selecting the displayed tool in both 24px expanded and 20px
+  collapsed rail buttons; the corner arrow remains the flyout target.
+
+### Verified
+- Headed Chromium interaction at 1360×860 and 960×640 verified center selection and flyout opening
+  for Pen, Brush/Pencil, and Auto Shapes across expanded and collapsed/scrolled rail layouts.
 
 ## [0.3.9] — 2026-11-28
 

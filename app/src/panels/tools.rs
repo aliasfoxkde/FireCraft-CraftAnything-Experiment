@@ -293,6 +293,14 @@ fn palette_tool_button(
     (response, rect)
 }
 
+fn flyout_corner_hit(rect: Rect, pointer: egui::Pos2) -> bool {
+    // Keep the hit region proportional to the button: 10px covered the center of the
+    // compact 20px button, while 12px covered the center of the regular 24px button.
+    // The 40% region retains the painted corner target without stealing the main glyph.
+    let corner_hit_size = (rect.width().min(rect.height()) * 0.4).clamp(8.0, 10.0);
+    pointer.x >= rect.right() - corner_hit_size && pointer.y >= rect.bottom() - corner_hit_size
+}
+
 fn vector_options(ui: &mut Ui, app: &mut FireCraft, compact: bool) {
     let p = app.palette;
     ui.add_space(if compact { 1.0 } else { 2.0 });
@@ -419,9 +427,9 @@ pub fn tools_panel_body(ui: &mut Ui, app: &mut FireCraft) {
                         format!("{} · {}", shown.tip, group.name)
                     };
                     let response = response.on_hover_text(tip);
-                    let corner_click = response.interact_pointer_pos().is_some_and(|pos| {
-                        pos.x >= rect.right() - 12.0 && pos.y >= rect.bottom() - 12.0
-                    });
+                    let corner_click = response
+                        .interact_pointer_pos()
+                        .is_some_and(|pos| flyout_corner_hit(rect, pos));
                     if response.clicked() {
                         if flyout && corner_click {
                             open_flyout = Some((
@@ -794,6 +802,21 @@ mod tests {
             Tool::Star,
         ] {
             assert!(group.contains(tool), "{} missing", tool.name());
+        }
+    }
+
+    #[test]
+    fn grouped_tool_center_selects_tool_and_corner_opens_flyout() {
+        for side in [20.0, 24.0] {
+            let icon = Rect::from_min_size(egui::Pos2::ZERO, Vec2::splat(side));
+            assert!(
+                !flyout_corner_hit(icon, icon.center()),
+                "the main tool glyph must remain a direct tool-selection target at {side}px"
+            );
+            assert!(
+                flyout_corner_hit(icon, pos2(icon.right() - 3.0, icon.bottom() - 3.0)),
+                "the visible corner triangle must open the grouped-tool flyout at {side}px"
+            );
         }
     }
 }

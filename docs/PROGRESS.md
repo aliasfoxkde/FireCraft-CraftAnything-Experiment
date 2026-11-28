@@ -2,6 +2,30 @@
 
 Newest first.
 
+## 2026-11-28 — Grouped tool hit target verified in a live browser
+
+- Real-browser clicks first reproduced the flyout stealing center selection in the Pen group. The
+  initial 10px hit target fixed the 24px button but a second 960×640 test found the same defect in
+  the collapsed rail's 20px Brush button. The Rust regression failed at 20px before the final fix;
+  the hit target now scales with button dimensions and the 20px/24px center/corner tests pass.
+- Built the exact final working tree to release WASM, served it locally, and drove it with headed
+  Chromium 154 at 1360×860 and 960×640. Pen, Brush/Pencil, and Auto Shapes were checked expanded;
+  Brush and Auto Shapes were selected and their flyouts opened after collapsing and scrolling the
+  rail. A closed triangle was created and an anchor dragged coherently. No page or console errors
+  occurred. Screenshots and build identity are in the [workflow receipt](testing/browser-tool-hit-area-2026-11-28.md).
+- Validation: 227 unit tests passed, 1 existing timing test ignored; 12 CLI, 5 hygiene, and 10 MCP
+  tests passed; strict Clippy and rustfmt passed. Docs, plist, module-size, whitespace, local WASM
+  build, and real-browser checks passed. The existing stripped-WASM `target_features` warning
+  remains.
+- The isolated 500-object frame-time test, WASM check, and `cargo deny check` passed. `cargo audit`
+  exits successfully with 13 configured/allowed upstream warnings (nine unsound `heapless 0.8.0`
+  advisories and four unmaintained transitive crates); tasks 38.6 and 44.10 remain open. LLVM
+  coverage is 20,933 / 29,172 lines (71.76%), 1,342 / 1,784 functions (75.22%), and 27,069 /
+  36,735 regions (73.69%); branch coverage is unavailable and the 99% target remains unmet.
+- Scope is intentionally explicit: other tool groups, native Windows/macOS input, and full toolset
+  parity remain task 51.2. This is not a blanket claim that all tools or Fireworks CS6 parity are
+  complete.
+
 ## 2026-11-28 — Floating canvas edits persist on WebAssembly and Linux desktop
 
 - The previous WASM **Float** action removed the canvas from the main workspace but did not create
