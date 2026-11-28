@@ -659,7 +659,7 @@ impl FireCraft {
             drag: None,
             undo: Vec::new(),
             redo: Vec::new(),
-            status: "Ready — FireCraft Studio (Adobe Fireworks CS6 Feature Parity)".to_string(),
+            status: "Ready — FireCraft".to_string(),
             top_right_tab: 0,
             layers_tab: 2,
             middle_right_tab: 1,
@@ -4418,6 +4418,14 @@ fn point_in_polygon(pt: Vec2, poly: &[Vec2]) -> bool {
 mod tests {
     use super::object::{polygon_area, polygon_boolean};
     use super::*;
+
+    #[test]
+    fn initial_status_does_not_claim_complete_fireworks_feature_parity() {
+        let app = FireCraft::new(None);
+
+        assert_eq!(app.status, "Ready — FireCraft");
+        assert!(!app.status.contains("Feature Parity"));
+    }
 
     /// Intent-level test fixture from the architecture review. It absorbs the layer,
     /// visibility, and selection setup that command tests used to repeat.
