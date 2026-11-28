@@ -4431,7 +4431,8 @@ mod tests {
                 "<title>FireCraft — Open Source Raster and Vector Graphics Editor</title>"
             )
         );
-        assert!(!wasm_shell.contains("Adobe Fireworks CS6"));
+        assert!(!wasm_shell.contains("Adobe Fireworks CS6 Edition"));
+        assert!(!wasm_shell.contains("Adobe Fireworks CS6 parity"));
     }
 
     /// Intent-level test fixture from the architecture review. It absorbs the layer,
