@@ -4422,9 +4422,16 @@ mod tests {
     #[test]
     fn initial_status_does_not_claim_complete_fireworks_feature_parity() {
         let app = FireCraft::new(None);
+        let wasm_shell = include_str!("../index.html");
 
         assert_eq!(app.status, "Ready — FireCraft");
         assert!(!app.status.contains("Feature Parity"));
+        assert!(
+            wasm_shell.contains(
+                "<title>FireCraft — Open Source Raster and Vector Graphics Editor</title>"
+            )
+        );
+        assert!(!wasm_shell.contains("Adobe Fireworks CS6"));
     }
 
     /// Intent-level test fixture from the architecture review. It absorbs the layer,
