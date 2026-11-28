@@ -85,6 +85,8 @@ when its behavior has been checked against the current build.
   source build, active Polygon/Star controls, real canvas drawing, screenshots, and limits.
 - [Workspace panel collapse browser pass](testing/browser-panel-collapse-2026-11-28.md) — one-click
   Properties and right-panel collapse/restore behavior with screenshots and scope limits.
+- [Responsive header browser pass](testing/browser-responsive-header-2026-11-28.md) — the 800px
+  clipping fix, Palette/Demos order, compact workspace selector, menu interactions, and screenshots.
 - [Canvas tools and effects plan](CANVAS-TOOLS-AND-EFFECTS-PLAN.md) — tool correctness and proof order.
 - [Reference project research](research/reference-projects.md),
   [Fireworks CS6 behavior audit](research/fireworks-cs6-behavior-audit.md), and

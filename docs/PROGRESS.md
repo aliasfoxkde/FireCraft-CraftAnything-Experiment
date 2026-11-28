@@ -2,6 +2,18 @@
 
 Newest first.
 
+## 2026-11-28 — Responsive header and Demos/Palette order
+
+- Reproduced top-bar clipping at 800×600 and found Demos displayed left of Palette. The compact
+  header keeps all ten CS6 menus, a compact Mode selector, Palette, and Demos visible; desktop
+  workspaces retain the full header controls. Demos now sits immediately right of Palette.
+- Headed Chromium checked Mode switching, Demos tutorial/example menu, and Palette command dialog
+  at 800×600, plus 960×640 and 1360×860 layouts. No browser errors. Exact screenshots and scope:
+  [responsive header receipt](testing/browser-responsive-header-2026-11-28.md).
+- The focused menu threshold regression and full local Rust suite passed (229 unit, 12 CLI, 5
+  hygiene, and 10 MCP tests; one existing timing test ignored); strict Clippy and rustfmt passed.
+- GitHub CI and GitForge validation are still required for this new source change.
+
 ## 2026-11-28 — One-click panel collapse verified in browser
 
 - On exact source `551afbe6c47fb47b9e55cc8a055cfd315f9b93e8`, headed Chromium at 1360×860
