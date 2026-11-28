@@ -22,6 +22,11 @@ Newest first.
   advisories and four unmaintained transitive crates); tasks 38.6 and 44.10 remain open. LLVM
   coverage is 20,933 / 29,172 lines (71.76%), 1,342 / 1,784 functions (75.22%), and 27,069 /
   36,735 regions (73.69%); branch coverage is unavailable and the 99% target remains unmet.
+- Pushing exposed two open GitHub Dependabot alerts against pinned Bleach 6.2.0 in the docs build.
+  Updated the hash-pinned requirement to Bleach 6.4.0 and added sanitizer tests for Unicode-obfuscated
+  `javascript:` URIs, `formaction`, and unapproved attributes. A fresh requirements-hash install,
+  both tests, and a 75-page docs build passed. The alert state will be rechecked after pushing this
+  update. Bleach announced that it is unmaintained, so replacement is tracked as task 52.1.
 - Scope is intentionally explicit: other tool groups, native Windows/macOS input, and full toolset
   parity remain task 51.2. This is not a blanket claim that all tools or Fireworks CS6 parity are
   complete.
