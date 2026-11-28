@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 2026-11-28 — One-click panel collapse verified in browser
+
+- On exact source `551afbe6c47fb47b9e55cc8a055cfd315f9b93e8`, headed Chromium at 1360×860
+  collapsed and restored the Properties panel and right panel stack with one click each.
+- The right-panel control remained in the top bar; the original layout was restored exactly
+  (initial and restored screenshot hashes match). Evidence and native-platform limits:
+  [panel browser receipt](testing/browser-panel-collapse-2026-11-28.md).
+
 ## 2026-11-28 — Grouped tool hit target verified in a live browser
 
 - Real-browser clicks first reproduced the flyout stealing center selection in the Pen group. The

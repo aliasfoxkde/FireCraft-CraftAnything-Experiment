@@ -83,6 +83,8 @@ when its behavior has been checked against the current build.
   environment, result, screenshot, and documentation metadata for a real user-flow run.
 - [Latest Tools widget browser pass](testing/browser-tools-active-controls-2026-11-28.md) — exact
   source build, active Polygon/Star controls, real canvas drawing, screenshots, and limits.
+- [Workspace panel collapse browser pass](testing/browser-panel-collapse-2026-11-28.md) — one-click
+  Properties and right-panel collapse/restore behavior with screenshots and scope limits.
 - [Canvas tools and effects plan](CANVAS-TOOLS-AND-EFFECTS-PLAN.md) — tool correctness and proof order.
 - [Reference project research](research/reference-projects.md),
   [Fireworks CS6 behavior audit](research/fireworks-cs6-behavior-audit.md), and
