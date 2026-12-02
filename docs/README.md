@@ -38,6 +38,10 @@ The inventory distinguishes implemented behavior from items still under verifica
 feature guide when a feature has no canonical page; do not duplicate the same behavior across the
 roadmap, tutorial, and audit.
 
+## Cross-device workspace
+
+- [Mobile and adaptive workspace](mobile/README.md) — desktop, tablet, phone, Fit in Window, touch/stylus, PWA, and ArtCraft WebOS integration plan. This is a proposal and implementation handoff; it does not claim these capabilities are already complete.
+
 ## Reference
 
 - [Keybindings](tutorials/keybindings.md) — current shortcut lookup table and focus notes.
