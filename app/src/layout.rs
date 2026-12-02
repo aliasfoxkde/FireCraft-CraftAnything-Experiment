@@ -20,6 +20,17 @@ pub fn show(ui: &mut Ui, app: &mut FireCraft) {
     let ctx = ui.ctx().clone();
     app.ctx = ctx.clone();
     app.frames = app.frames.saturating_add(1);
+    let screen_rect = ctx.content_rect();
+    let (new_profile, new_orientation) =
+        crate::responsive::classify_viewport(screen_rect.width(), screen_rect.height());
+    if new_profile != app.profile || new_orientation != app.orientation {
+        app.profile = new_profile;
+        app.orientation = new_orientation;
+        if app.view_policy == crate::responsive::ViewPolicy::Fit {
+            app.pending_fit = true;
+        }
+    }
+    app.input_capability.has_touch |= ctx.input(|i| i.has_touch_screen());
     #[cfg(target_arch = "wasm32")]
     for payload in crate::take_browser_pastes() {
         app.paste_with_text(Some(&payload));
@@ -85,7 +96,8 @@ pub fn show(ui: &mut Ui, app: &mut FireCraft) {
     // 4. Bottom Dock: Properties, Symbol Properties & Intelligence Inspector.
     // Height is owned by the app (not egui panel memory) so a drag cannot snap back when the
     // nested panel re-measures its content.
-    if app.show_bottom_inspector {
+    let is_phone = app.profile == crate::responsive::WorkspaceProfile::Phone;
+    if app.show_bottom_inspector && !is_phone {
         let frame =
             egui::Frame::new()
                 .fill(app.palette.panel)
@@ -106,7 +118,7 @@ pub fn show(ui: &mut Ui, app: &mut FireCraft) {
     }
 
     // 5. Left/Right/Floating CS6 Tool Strip (with top grip bar to drag/float/snap + >> / << collapse)
-    if app.show_tools_dock {
+    if app.show_tools_dock && !is_phone {
         let tools_w = if app.tools_collapsed { 40.0 } else { 90.0 };
         match app.tools_zone {
             crate::app::ToolsDockMode::Left => {
@@ -149,7 +161,7 @@ pub fn show(ui: &mut Ui, app: &mut FireCraft) {
         .panel_groups
         .iter()
         .any(|g| g.zone == crate::app::DockZone::LeftInner && !g.tabs.is_empty());
-    if app.show_right_dock && has_left_inner {
+    if app.show_right_dock && has_left_inner && !is_phone {
         egui::Panel::left("dock_left_inner")
             .default_size(240.0)
             .min_size(200.0)
@@ -168,7 +180,7 @@ pub fn show(ui: &mut Ui, app: &mut FireCraft) {
     // 6. Right/Left/Floating Panel Dock: CS6 Stacked Tab-Groups (or Collapsed Iconic Strip)
     let mut right_outer_rect = None;
     let mut right_inner_rect = None;
-    if app.show_right_dock {
+    if app.show_right_dock && !is_phone {
         let collapsed_w = if app.workspace_preset == "Iconic Mode" {
             36.0
         } else {
@@ -337,7 +349,7 @@ pub fn show(ui: &mut Ui, app: &mut FireCraft) {
         });
 
     // 8. Floating CS6 Tools Palette (when undocked via its top grip bar)
-    if app.show_tools_dock && app.tools_zone == crate::app::ToolsDockMode::Floating {
+    if app.show_tools_dock && !is_phone && app.tools_zone == crate::app::ToolsDockMode::Floating {
         let tools_w = if app.tools_collapsed { 40.0 } else { 90.0 };
         let screen = ui.ctx().content_rect();
         let max_h = (screen.height() - 160.0).max(240.0);

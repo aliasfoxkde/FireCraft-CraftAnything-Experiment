@@ -7,6 +7,7 @@ mod app;
 mod canvas;
 mod colors;
 mod constants;
+mod context_menu;
 mod demo;
 mod dialogs;
 mod doc;
@@ -20,6 +21,7 @@ mod mcp;
 mod menus;
 mod page;
 mod panels;
+mod responsive;
 #[cfg(windows)]
 mod shell_windows;
 mod theme;

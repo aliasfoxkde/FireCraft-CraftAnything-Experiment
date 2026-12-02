@@ -616,7 +616,15 @@ impl FireCraft {
             || self.show_bottom_inspector
             || self.show_main_toolbar;
         if any_dock_visible && !self.full_screen_canvas {
+            self.pre_immersive_snapshot = Some(crate::responsive::WorkspaceSnapshot {
+                show_tools: self.show_tools_dock,
+                show_panels: self.show_right_dock,
+                show_inspector: self.show_bottom_inspector,
+                show_toolbar: self.show_main_toolbar,
+                presentation: self.presentation,
+            });
             self.full_screen_canvas = true;
+            self.presentation = crate::responsive::PresentationMode::Immersive;
             self.show_tools_dock = false;
             self.show_right_dock = false;
             self.show_bottom_inspector = false;
@@ -626,11 +634,20 @@ impl FireCraft {
                     .to_string();
         } else {
             self.full_screen_canvas = false;
-            self.show_tools_dock = true;
-            self.show_right_dock = true;
-            self.show_bottom_inspector = true;
-            self.show_main_toolbar = true;
-            self.status = "Restored CS6 workspace panels (Tab / F4)".to_string();
+            if let Some(snap) = self.pre_immersive_snapshot.take() {
+                self.show_tools_dock = snap.show_tools;
+                self.show_right_dock = snap.show_panels;
+                self.show_bottom_inspector = snap.show_inspector;
+                self.show_main_toolbar = snap.show_toolbar;
+                self.presentation = snap.presentation;
+            } else {
+                self.show_tools_dock = true;
+                self.show_right_dock = true;
+                self.show_bottom_inspector = true;
+                self.show_main_toolbar = true;
+                self.presentation = crate::responsive::PresentationMode::Standard;
+            }
+            self.status = "Restored workspace panels (Tab / F4)".to_string();
         }
     }
 

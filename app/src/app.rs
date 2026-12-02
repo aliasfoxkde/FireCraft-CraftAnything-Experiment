@@ -551,6 +551,12 @@ pub struct FireCraft {
     /// Set when a view should be fitted once the canvas rect is known. Fitting at load time
     /// used a stale/zero canvas size, so a demo opened at 960 px kept the 1360 px zoom.
     pub pending_fit: bool,
+    pub profile: crate::responsive::WorkspaceProfile,
+    pub orientation: crate::responsive::Orientation,
+    pub presentation: crate::responsive::PresentationMode,
+    pub view_policy: crate::responsive::ViewPolicy,
+    pub input_capability: crate::responsive::InputCapability,
+    pub pre_immersive_snapshot: Option<crate::responsive::WorkspaceSnapshot>,
     pub cursor_doc_pos: Option<Vec2>,
     pub brush_size: f32,
     /// Soft edge width as a fraction of the eraser radius (0 = hard edge).
@@ -628,8 +634,7 @@ impl FireCraft {
     pub fn new(screenshot_path: Option<String>) -> Self {
         let theme_mode = ThemeMode::System;
         let palette = theme::resolve(theme_mode);
-        let mut initial_doc = Document::new(constants::DEFAULT_WIDTH, constants::DEFAULT_HEIGHT);
-        initial_doc.zoom = 0.50; // Fit 1920x1080 comfortably in the initial viewport
+        let initial_doc = Document::new(constants::DEFAULT_WIDTH, constants::DEFAULT_HEIGHT);
         let mut app = Self {
             ctx: Context::default(),
             file_io: Box::new(files::FormatFileService),
@@ -732,7 +737,13 @@ impl FireCraft {
             snap_to_objects: true,
             show_guides: true,
             show_slices: true,
-            pending_fit: false,
+            pending_fit: true,
+            profile: crate::responsive::WorkspaceProfile::Desktop,
+            orientation: crate::responsive::Orientation::Landscape,
+            presentation: crate::responsive::PresentationMode::Standard,
+            view_policy: crate::responsive::ViewPolicy::Fit,
+            input_capability: crate::responsive::InputCapability::default(),
+            pre_immersive_snapshot: None,
             infinite_canvas: false,
             onion_skin: false,
             align_to_canvas: false,

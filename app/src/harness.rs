@@ -170,6 +170,28 @@ mod tests {
     }
 
     #[test]
+    fn responsive_viewport_matrix_boots_and_preserves_document_geometry() {
+        let mut harness = Harness::new();
+        let initial_w = harness.app.doc.page().width;
+        let initial_h = harness.app.doc.page().height;
+        let initial_dirty = harness.app.doc.dirty;
+        for (w, h, expected_profile) in [
+            (1360.0, 860.0, crate::responsive::WorkspaceProfile::Desktop),
+            (1024.0, 768.0, crate::responsive::WorkspaceProfile::Desktop),
+            (768.0, 1024.0, crate::responsive::WorkspaceProfile::Tablet),
+            (390.0, 844.0, crate::responsive::WorkspaceProfile::Phone),
+            (844.0, 390.0, crate::responsive::WorkspaceProfile::Tablet),
+        ] {
+            let shapes = harness.frame(w, h, Vec::new());
+            assert!(shapes > 50, "{w}x{h} painted only {shapes} shapes");
+            assert_eq!(harness.app.profile, expected_profile);
+            assert_eq!(harness.app.doc.page().width, initial_w);
+            assert_eq!(harness.app.doc.page().height, initial_h);
+            assert_eq!(harness.app.doc.dirty, initial_dirty);
+        }
+    }
+
+    #[test]
     fn every_alt_mnemonic_opens_its_menu_and_escape_closes_it() {
         let menus = [
             (Key::F, 0),

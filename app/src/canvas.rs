@@ -202,6 +202,7 @@ pub fn show(ui: &mut egui::Ui, app: &mut FireCraft) {
             i.key_down(egui::Key::Space),
             i.smooth_scroll_delta(),
             i.zoom_delta(),
+            i.multi_touch(),
         )
     });
     let (
@@ -219,6 +220,7 @@ pub fn show(ui: &mut egui::Ui, app: &mut FireCraft) {
         space_down,
         scroll_vec,
         egui_zoom_delta,
+        multi_touch,
     ) = pointer;
 
     if !alt {
@@ -313,8 +315,17 @@ pub fn show(ui: &mut egui::Ui, app: &mut FireCraft) {
         } else {
             scroll_vec.x
         };
+        if let Some(mt) = multi_touch {
+            app.view_policy = crate::responsive::ViewPolicy::Manual;
+            app.doc.pan += mt.translation_delta;
+            if (mt.zoom_delta - 1.0).abs() > 0.001 {
+                app.doc.zoom =
+                    (app.doc.zoom * mt.zoom_delta).clamp(constants::ZOOM_MIN, constants::ZOOM_MAX);
+            }
+        }
         let has_egui_zoom = (egui_zoom_delta - 1.0).abs() > 0.001;
         if has_egui_zoom || scroll_vec.length_sq() > 0.05 {
+            app.view_policy = crate::responsive::ViewPolicy::Manual;
             if ctrl || has_egui_zoom {
                 let before = doc_pos;
                 let factor = if has_egui_zoom {
