@@ -4,7 +4,7 @@
 
 Implement the responsive experience in dependency order. Do not polish dozens of mobile controls while input and workspace ownership remain unclear.
 
-The experiment currently provides a rich egui implementation. The established FireCraft repository is the migration destination and has a different workspace layout. Confirm the current implementation target before selecting code paths.
+This repository is the canonical FireCraft application and the sole implementation target for this work. Extend its existing Rust/egui application in place; do not redirect implementation to the historical aliasfoxkde/FireCraft repository.
 
 No phase may claim completion from compilation alone. Each phase requires automated evidence and, where relevant, browser/physical-device evidence.
 
