@@ -148,8 +148,8 @@ The app shows graceful fallback rather than failing startup when an optional cap
 ## 8. FireCraft/WebOS boundary
 
 Repositories:
-- FireCraft: https://github.com/aliasfoxkde/FireCraft
-- Current experiment reference: https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment
+- FireCraft implementation target (this repository): https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment
+- Historical/reference donor only: https://github.com/aliasfoxkde/FireCraft
 - WebOS: https://github.com/aliasfoxkde/ArtCraft-WebOS
 
 WebOS owns:
