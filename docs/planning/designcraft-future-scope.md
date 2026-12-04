@@ -1,10 +1,10 @@
 # DesignCraft — future product scope and separation plan
 
-**Status:** concept and future scope only. No second application, feature implementation, branch, dependency or public product commitment is authorized here.  
-**Working name:** DesignCraft; not trademark/domain/package-name cleared.  
-**Prepared:** 2026-12-04.  
-**Current working repository:** [FireCraft-CraftAnything-Experiment](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment).  
-**Intended future FireCraft repository:** [aliasfoxkde/FireCraft](https://github.com/aliasfoxkde/FireCraft), after owner-directed polish and cleanup.
+- **Status:** concept and future scope only. No second application, feature implementation, branch, dependency or public product commitment is authorized here.
+- **Working name:** DesignCraft; not trademark/domain/package-name cleared.
+- **Prepared:** 2026-12-04.
+- **Current working repository:** [FireCraft-CraftAnything-Experiment](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment).
+- **Intended future FireCraft repository:** [aliasfoxkde/FireCraft](https://github.com/aliasfoxkde/FireCraft), after owner-directed polish and cleanup.
 
 ## 1. Recommendation
 

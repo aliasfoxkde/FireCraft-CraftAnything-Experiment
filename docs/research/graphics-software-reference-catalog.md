@@ -1,6 +1,6 @@
 # Open-source creative software reference catalog
 
-**Reviewed:** 2026-12-04  
+**Reviewed:** 2026-12-04
 **Purpose:** discover mature and emerging open-source projects whose workflows, source architecture, data models, rendering, export, typography, print, animation and image-processing behavior can inform FireCraft and a possible future DesignCraft.
 
 This is a research index, not a dependency approval list, compatibility claim or license/legal opinion. No code or assets are imported by this work. Check the exact source host, branch/tag/commit, project maturity, language/framework, tests, root and per-file licenses, bundled resources and transitive dependencies before considering code reuse. FireCraft is clean-room software: do not copy Adobe code, assets, proprietary samples or third-party code without separate provenance and license approval.
