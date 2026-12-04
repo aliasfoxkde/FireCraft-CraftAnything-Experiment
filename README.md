@@ -1,8 +1,8 @@
 # FireCraft
 
-**FireCraft - Open Source Raster and Vector Graphics Editor.** A clean-room, modern reimagining of
-Adobe Fireworks CS6, built in Rust with egui/eframe. It combines raster and vector editing, web
-graphics, animation states, live effects, MCP automation, and a portable desktop workflow.
+[![Featured in Awesome REA](https://img.shields.io/badge/Featured%20in-Awesome%20REA-f0b429)](https://github.com/AIshihzong/awesome-reverse-engineer-anything)
+
+**FireCraft — Open Source Raster and Vector Graphics Editor.** A clean-room, modern reimagining of Adobe Fireworks CS6, built in Rust with egui/eframe. It combines raster and vector editing, web graphics, animation states, live effects, MCP automation, and a portable desktop workflow.
 
 > FireCraft is not affiliated with Adobe. It contains no Adobe code.
 
@@ -10,56 +10,56 @@ graphics, animation states, live effects, MCP automation, and a portable desktop
 
 This repository is the **current FireCraft working repository** for the owner-directed polish and cleanup pass. After that work is accepted, the intended product destination is the existing [aliasfoxkde/FireCraft repository](https://github.com/aliasfoxkde/FireCraft). That migration has not happened yet. Continue normal development here until a reviewed migration plan is approved and the destination is verified.
 
-The two repositories must not be overwritten or merged wholesale. Preserve their histories, tags, releases, unique code, documentation, issues and deployment configuration until a source/destination audit establishes the correct transition method and rollback. The migration planning history in [PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md](docs/PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md) and [LEGACY-FIRECRAFT-MIGRATION-REGISTER.md](docs/LEGACY-FIRECRAFT-MIGRATION-REGISTER.md) contains an earlier direction and is explicitly superseded by the owner decision recorded on 2026-12-04.
+The two repositories must not be overwritten or merged wholesale. Preserve their histories, tags, releases, unique code, documentation, issues and deployment configuration until a source/destination audit establishes the correct transition method and rollback. The migration planning history in [PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md](docs/planning/PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md) and [LEGACY-FIRECRAFT-MIGRATION-REGISTER.md](docs/history/LEGACY-FIRECRAFT-MIGRATION-REGISTER.md) contains an earlier direction and is explicitly superseded by the owner decision recorded on 2026-12-04.
 
 FireCraft remains a focused, modern Fireworks CS6-style raster/vector/web-graphics editor. Broader publishing, professional prepress, RAW photo, advanced motion/video and all-in-one studio ideas are recorded as future **DesignCraft** candidates, not commitments to expand FireCraft. See [DesignCraft future scope](docs/planning/designcraft-future-scope.md), the [software reference catalog](docs/research/graphics-software-reference-catalog.md), and the [feature extraction matrix](docs/research/feature-extraction-matrix.md).
 
+## Screenshots
+
+Side by side: FireCraft and the companion ArtCraft WebOS.
+
+| FireCraft | ArtCraft WebOS |
+| :---: | :---: |
+| ![FireCraft workspace with the flame emblem open and the Optimize and Layers panels docked](docs/testing/evidence/hero-workspace.png) | ![ArtCraft WebOS desktop](screenshots/artcraft-webos-desktop.png) |
+
+*FireCraft: flame emblem, docked Optimize and Layers panels. WebOS: the desktop shell with its app grid and window chrome. Screenshots prove appearance, not interaction — see the [workflow evidence process](docs/planning/DOCUMENTATION-AND-WORKFLOW-EVIDENCE.md).*
+
 ## Download and try FireCraft
 
-- **[Download the latest release — FireCraft v0.3.11](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment/releases/tag/v0.3.11)**
-  for Windows, macOS, Linux, and WebAssembly. Linux packages include AppImage, DEB, and Flatpak.
-- **[Open the v0.3.11 Web app on GitHub Pages](https://aliasfoxkde.github.io/FireCraft-CraftAnything-Experiment/)**;
-  check the served `BUILD-INFO.txt` for its exact source revision.
-- **[Browse the hosted documentation site](https://aliasfoxkde.github.io/FireCraft-CraftAnything-Experiment/documentation/)** for a searchable guide index, tutorials, feature references, roadmap, and engineering notes.
-- **[Open the Cloudflare review preview — v0.3.11](https://wasm-review-v0-3-11.firecraft-web.pages.dev/)**.
-  Check the served build marker for its exact source; the production marketing site remains a
-  separate deployment.
-- Explore the companion [ArtCraft WebOS demo](https://artcraft-webos.pages.dev/) or browse the
-  [documentation and tutorials](docs/README.md).
+- **[Download the latest release](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment/releases/latest)** — Windows, macOS, Linux, and WebAssembly. Linux packages include AppImage, DEB, and Flatpak.
+- **[Open the Web app on GitHub Pages](https://aliasfoxkde.github.io/FireCraft-CraftAnything-Experiment/)** — the live WASM build; check the served `BUILD-INFO.txt` for its exact source revision.
+- **[Browse the hosted documentation site](https://aliasfoxkde.github.io/FireCraft-CraftAnything-Experiment/documentation/)** — searchable guide index, tutorials, feature references, roadmap, and engineering notes.
+- Explore the companion [ArtCraft WebOS](https://artcraft-webos.pages.dev/) — its [source](https://github.com/aliasfoxkde/ArtCraft-WebOS) and [README](https://github.com/aliasfoxkde/ArtCraft-WebOS#readme).
+- Browse the [documentation](docs/README.md).
+
+## Features
+
+Detailed inventory and per-feature behavior: [Feature Surface](docs/features/README.md).
+
+- **CS6-style workspace**: 10 menus, tool palette, dual dock, collapsible/floating/snapping panel groups, multi-document tabs, Original/Preview/2-Up/4-Up, full-screen canvas.
+- **36 tools**, including oval marquee, freeform vector paths, Replace Color, and Red Eye Removal.
+- **God-view infinite canvas** that extends the page background, reveals off-page objects, and ghosts hidden layers while keeping flat exports page-bounded.
+- **Find & Replace** for text/names **and colors** (fills, strokes, gradient stops, live-effect colors), with live match counts and Find Next.
+- **Layered `.fw.png`** round-trip: normal PNG plus embedded project data for pages, layers, symbols, styles, and out-of-page objects.
+- **Real Intelligence panel** using any OpenAI-compatible endpoint; it reports setup/errors instead of inventing output.
+- **MCP JSON-RPC 2.0 server** and headless CLI (`info`, `export`, `convert`, `batch`, `apply`, `list-commands`).
+- **In-app file browser** with editable address bar, compact type filters, and smooth dragging.
+- **Themes** (Dark/Light/System/Custom with a live-tuning dialog), export-only raster scale (25–400%, Lanczos3), an expanded export dialog, and px/mm/in/pt/% canvas sizing.
+- **Windows integration**: AppUserModelID and best-effort Jump List for recent documents and tasks.
+
+Current status, limitations, and verification limits are in the [latest audit](docs/audits/AUDIT-2026-11-30.md) and the [feature inventory](docs/features/README.md). Bridge process integration is unavailable; the menu entry is disabled.
 
 ## Documentation
 
-The [hosted documentation site](https://aliasfoxkde.github.io/FireCraft-CraftAnything-Experiment/documentation/)
-provides searchable navigation, featured guides, article reading, and links to the GitHub Wiki. The
-[repository documentation map](docs/README.md) lists the source pages and groups them by purpose.
+All docs live in [`docs/`](docs/README.md). The documentation map lists every page with a short description; the [roadmap](docs/planning/PRODUCT_ROADMAP.md) tracks planned work and exit criteria.
 
-- **Product and releases:** [roadmap](docs/PRODUCT_ROADMAP.md), [changelog](.github/CHANGELOG.md),
-  and [Windows 11 review checklist](docs/testing/windows-11-review-v0.3.11.md).
-- **Learn:** [tutorials](docs/tutorials/README.md) and [keybindings](docs/tutorials/keybindings.md).
-- **Feature guides:** [feature inventory](docs/features/README.md), [infinite canvas](docs/features/infinite-canvas.md),
-  [Find & Replace](docs/features/find-replace.md), and [file browser](docs/features/file-browser.md).
-- **Develop:** [architecture](docs/architecture.md), [build and release](docs/build-release.md),
-  [contribution guide](.github/CONTRIBUTING.md), and [agent instructions](AGENTS.md).
-- **Planning and evidence:** [active tasks](docs/TASKS.md), [current audit](docs/AUDIT-2026-11-28.md),
-  and [workflow documentation plan](docs/DOCUMENTATION-AND-WORKFLOW-EVIDENCE.md).
-
-## What is in the box
-
-- **CS6-style workspace**: 10 menus, tool palette, dual dock, collapsible/floating/snapping panel
-  groups, multi-document tabs, Original/Preview/2-Up/4-Up, full-screen canvas.
-- **36 tools**, including oval marquee, freeform vector paths, Replace Color, and Red Eye Removal.
-- **God-view infinite canvas** that extends the page background, reveals off-page objects, and
-  ghosts hidden layers while keeping flat exports page-bounded.
-- **Find & Replace** for text/names **and colors** (fills, strokes, gradient stops, live-effect
-  colors), with live match counts and Find Next.
-- **Layered `.fw.png`** round-trip: normal PNG plus embedded project data for pages, layers,
-  symbols, styles, and out-of-page objects.
-- **Real Intelligence panel** using any OpenAI-compatible endpoint; it reports setup/errors instead
-  of inventing output.
-- **MCP JSON-RPC 2.0 server** and headless CLI (`info`, `export`, `convert`, `batch`, `apply`,
-  `list-commands`).
-- **In-app file browser** with editable address bar, compact type filters, and smooth dragging.
-- **Windows integration**: AppUserModelID and best-effort Jump List for recent documents and tasks.
+- **Learn:** [Tutorials](docs/tutorials/README.md) and [Keybindings](docs/tutorials/keybindings.md)
+- **Features:** [Feature inventory](docs/features/README.md), [Infinite canvas](docs/features/infinite-canvas.md), [Find & Replace](docs/features/find-replace.md), [File browser](docs/features/file-browser.md), [Vector paths](docs/features/vector-paths.md), [Gradients](docs/features/gradients.md)
+- **Reference:** [GLOSSARY](docs/GLOSSARY.md), [Keybindings](docs/tutorials/keybindings.md), [MCP and CLI](docs/features/README.md#automation)
+- **Develop:** [Architecture](docs/architecture.md), [Build & release](docs/build-release.md), [Architecture decisions](docs/adr/README.md), [Contributing guide](.github/CONTRIBUTING.md)
+- **Evidence:** [Latest audit](docs/audits/AUDIT-2026-11-30.md), [Active tasks](docs/TASKS.md), [Progress log](docs/PROGRESS.md), [Reports](docs/REPORTS.md)
+- **Conventions:** [Repository conventions](docs/CONVENTIONS.md)
+- **Planning:** [Roadmap](docs/planning/PRODUCT_ROADMAP.md), [GLOSSARY](docs/GLOSSARY.md), [Documentation plan](docs/planning/DOCUMENTATION-AND-WORKFLOW-EVIDENCE.md)
 
 ## Quick start
 
@@ -77,9 +77,7 @@ rustup target add x86_64-pc-windows-gnu
 cargo build --release --target x86_64-pc-windows-gnu
 ```
 
-The release profile uses LTO, one codegen unit, aborting panics, and stripped symbols. See
-[Build & Release](docs/build-release.md) for the distribution layout and why FireCraft ships one
-portable executable rather than a directory of DLLs.
+The release profile uses LTO, one codegen unit, aborting panics, and stripped symbols. See [Build & Release](docs/build-release.md) for the distribution layout and why FireCraft ships one portable executable rather than a directory of DLLs.
 
 ## CLI examples
 
@@ -95,12 +93,3 @@ firecraft mcp --demo
 
 FireCraft is released under the [MIT License](LICENSE). It is a clean-room project and is not
 affiliated with Adobe; see the trademark note at the end of the license.
-
-## Repository conventions
-
-- Domain vocabulary: [GLOSSARY.md](docs/GLOSSARY.md)
-- Architecture decisions: [docs/adr/](docs/adr/)
-- Reference research: [docs/research/](docs/research/)
-- Agent guidance: [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md)
-- Do not commit build artifacts.
-- Keep modules and docs focused; split by user goal before a file becomes a monolith.
