@@ -1,5 +1,7 @@
 # Legacy FireCraft → Experiment Repository Migration Register
 
+> **Historical register — superseded direction (2026-12-04):** This file documents the previous migration direction from the existing aliasfoxkde/FireCraft repository into the experiment repository. The owner has since directed that FireCraft-CraftAnything-Experiment remain the active polish/cleanup location and then move to the existing aliasfoxkde/FireCraft repository. This register remains historical evidence about capabilities, issues and branches, but it is not the current migration plan. Do not apply its old target/donor labels as current instructions and do not mutate the destination based on this register. Current direction and source/destination audit requirements: [DesignCraft future scope](planning/designcraft-future-scope.md).
+
 > **Prepared:** 2026-11-26 (America/Chicago).
 > **Target repository:** `aliasfoxkde/FireCraft-CraftAnything-Experiment`.
 > **Donor/reference repository:** `aliasfoxkde/FireCraft`.

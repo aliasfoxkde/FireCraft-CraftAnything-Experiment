@@ -1601,3 +1601,5 @@ unverified. Do not restate the plan; link it.
   Other tool groups, more resize boundaries, and native desktop interactions remain open.
 - Added exact build hash, screenshots, console notes, and scope limits in
   [the browser receipt](testing/browser-tools-active-controls-2026-11-28.md).
+
+- **2026-12-04** — Expanded creative-software research; added the source catalog, FireCraft/DesignCraft feature extraction matrix and provisional DesignCraft future-scope plan. Updated repository direction to the owner-directed post-polish migration into the existing FireCraft repository. Documentation-only; no application code, third-party code/assets or destination-repository changes. See [PR #82](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment/pull/82).

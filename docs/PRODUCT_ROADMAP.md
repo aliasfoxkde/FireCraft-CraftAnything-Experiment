@@ -2,7 +2,7 @@
 
 **Product:** FireCraft — Open Source Raster and Vector Graphics Editor
 **Audience:** users, contributors, maintainers, extension authors
-**Status date:** 2026-11-28
+**Status date:** 2026-12-04
 **Status:** living plan; this document describes current foundations and proposed work, not a promise of delivery dates.
 **Execution record:** [`TASKS.md`](TASKS.md) is the only active checkbox ledger.
 **Architecture and quality:** [`architecture.md`](architecture.md), [`PLAN.md`](PLAN.md), and [`AUDIT.md`](AUDIT.md).
@@ -30,23 +30,13 @@ FireCraft brings vector and raster editing, web graphics production, and design 
 7. **Evidence before claims:** a rendered control, build, or passing unit test alone does not prove a complete end-user workflow.
 8. **Clean-room implementation:** reference projects inform design and feature priorities; their code, assets, names, and licenses are not imported without explicit compatibility review.
 
-## Canonical repository and consolidation direction — 2026-11-26
+## Repository direction and planned migration — 2026-12-04
 
-This repository, `aliasfoxkde/FireCraft-CraftAnything-Experiment`, is the canonical FireCraft product.
-The earlier `aliasfoxkde/FireCraft` repository is retained as a donor/reference source, not as the
-destination architecture. Its richer engine, native Fireworks format handling, codecs, scripting,
-automation, tests, feature specifications, issues and release work will be evaluated for selective
-migration into this application.
+This repository, `aliasfoxkde/FireCraft-CraftAnything-Experiment`, is the **current working repository** for the FireCraft polish and cleanup pass. The owner has directed that the product move to the existing `aliasfoxkde/FireCraft` repository after that work is accepted. The destination has not been modified by this planning update, and no migration is authorized until its method, contents, safeguards and rollback are reviewed.
 
-This is a preserve-and-improve strategy, not a wholesale merge. Keep the current egui application,
-document model, FileService, command/CLI/MCP paths, test harness, CI, agent instructions and existing
-release history. Do not merge unrelated repository histories, create a second app/document model,
-or maintain duplicate task and product roadmaps.
+Earlier consolidation documents were written under a previous owner direction that made this experiment repository the permanent destination. That assumption is superseded. Preserve both repositories' histories, releases, tags, unique code, tasks and deployment assets until a dedicated source/destination audit decides whether to use a GitHub transfer/rename, a history-preserving migration or a selective tree transition. Do not force unrelated histories together or overwrite the destination.
 
-The operating plan is [PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md](PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md);
-the donor capability/ticket mapping is [LEGACY-FIRECRAFT-MIGRATION-REGISTER.md](LEGACY-FIRECRAFT-MIGRATION-REGISTER.md);
-the immediate agent sequence is [AGENT-HANDOFF-2026-11-26.md](AGENT-HANDOFF-2026-11-26.md).
-Execution checkboxes remain exclusively in [TASKS.md](TASKS.md).
+The current direction is recorded in [DesignCraft future scope](planning/designcraft-future-scope.md) and the historical [consolidation snapshot](PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md). The old [migration register](LEGACY-FIRECRAFT-MIGRATION-REGISTER.md) is retained for history, not current authority. Execution checkboxes remain exclusively in [TASKS.md](TASKS.md).
 
 ## Current product foundations
 
@@ -150,7 +140,7 @@ capability is included in the current product claims.
 
 **Exit:** deterministic stroke tests, pressure/tilt capability matrix, performance benchmarks, and real-device touch/stylus evidence for each supported platform.
 
-### Phase 5 — Photography, RAW, and advanced color
+### Phase 5 — Photography, RAW, and advanced color (DesignCraft candidate; not FireCraft core)
 
 **Goal:** add optional photo workflows without weakening the graphics editor's predictable color behavior.
 
@@ -163,7 +153,7 @@ capability is included in the current product claims.
 
 **Exit:** color-management ADR, deterministic fixtures, round-trip tests for supported profiles, and measured image pipeline behavior. “Lightroom-like” is a direction, not a parity claim.
 
-### Phase 6 — Timeline, animation, video, and CorridorKey integration
+### Phase 6 — Timeline, animation, video, and CorridorKey integration (DesignCraft candidate; not FireCraft core)
 
 **Goal:** extend frame/state workflows toward motion graphics and optional greenscreen processing.
 
@@ -184,7 +174,7 @@ capability is included in the current product claims.
 1. Maintain a public roadmap, completed feature list, tutorials, keybinding guide, format compatibility matrix, contributor guide, and changelog as dedicated documents linked from README and in-app Help.
 2. Add a dedicated FireCraft marketing-site page for extensions. Explain official and community status, compatibility, permissions, review process, support expectations, licensing, and a clear submit-extension path; link to the public catalog when it is operational.
 3. Establish issue templates and in-app feedback links; review submissions and publish decisions in the repository issue tracker. The [support pipeline proposal](SUPPORT-FEEDBACK-PIPELINE-HANDOFF-2026-11-27.md) is a design reference only; it does not approve autonomous merge or release authority.
-4. Reconcile experiment and main FireCraft repositories through an explicit migration plan: source-of-truth decision, history/branch mapping, duplicate issue and PR mapping, remote settings, release tags, and rollback path.
+4. After polish and cleanup are accepted, migrate the current working state from FireCraft-CraftAnything-Experiment into the existing aliasfoxkde/FireCraft destination through a separately reviewed transition plan: compare source/destination trees, histories, branches, tags, issues, PRs, workflows, secrets, releases and Pages; choose GitHub transfer/rename, history-preserving migration or selective tree transition; validate rollback and redirects before changing canonical links. Do not overwrite the destination or perform an unreviewed history merge.
 5. Repair GitHub Actions and local GitForge CI drift; use one source SHA and record build/test/artifact identities. Require semantic application smoke tests, not health checks alone.
 6. Build target-native packages and validate install, launch, edit, save, reopen, export, update, and uninstall on supported operating systems. Cross-compilation alone is not platform certification.
 7. Publish release artifacts with manifest, SHA-256, license/notices, SBOM, provenance/attestation where supported, and clear release notes.
@@ -194,7 +184,7 @@ capability is included in the current product claims.
 
 **Exit:** repository ownership and release source are explicit; required workflows pass on the exact tag SHA; platform receipts are recorded; site deployment can be traced to source and rolled back.
 
-### Phase 8 — Version history, page output, and publishing
+### Phase 8 — Version history, page output, and publishing (FireCraft basics; DesignCraft advanced publishing)
 
 **Goal:** make a design's history and downstream delivery understandable without turning FireCraft into a source-control client or web-hosting service by default.
 
@@ -223,7 +213,7 @@ capability is included in the current product claims.
 
 **Exit:** each shipped capability has a privacy/data-flow review, user consent and cost controls, keyboard/accessibility coverage, cancellation/error tests, provider-specific support matrix, and an off switch that leaves core editing usable.
 
-### Phase 10 — 3D and expanded workspace research
+### Phase 10 — 3D and expanded workspace research (DesignCraft/research candidate)
 
 **Goal:** decide whether lightweight 3D viewing/editing belongs in FireCraft and define a strict boundary if it does.
 
@@ -233,6 +223,19 @@ capability is included in the current product claims.
 4. Evaluate whether an integrated terminal, SSH client, or AI/IDE workspace solves a demonstrated creator workflow. Treat process launch, remote hosts, filesystem access, credentials, extension scripts, and AI tools as one threat-model surface; prefer launching a user's configured external tool when that meets the need.
 
 **Exit:** a documented continue/defer/reject decision with user evidence, a bounded spike report if accepted, license/security review, and explicit non-goals. No 3D or agent-workbench support is advertised before target-hardware interaction tests.
+
+## FireCraft focus and DesignCraft future scope
+
+FireCraft is a focused modern Fireworks CS6-style hybrid raster/vector graphics editor for web graphics, UI assets, illustrations, icons, symbols, pages/states, slices, practical graphics typography and lightweight prototyping. Advanced book/magazine publishing, full prepress, RAW photo development, general-purpose timeline/video production, advanced node compositing and broad presentation/collaboration suites are **DesignCraft candidates**, not commitments to expand FireCraft.
+
+See [DesignCraft future scope](planning/designcraft-future-scope.md), [expanded software reference catalog](research/graphics-software-reference-catalog.md) and [feature extraction matrix](research/feature-extraction-matrix.md). DesignCraft is a provisional name that needs product/trademark/domain/package review. No second application or permanent branch is approved.
+
+### Phase disposition guidance
+
+- Phase 5 photo/RAW/HDR is DesignCraft candidate work; FireCraft retains only image adjustments that directly support graphics workflows.
+- Phase 6 keyframe timelines/video are DesignCraft candidate work; FireCraft may retain simple states and tightly scoped animated/web export.
+- Phase 8 basic dimensions, DPI and validated artwork PDF output may remain in FireCraft; long-form page layout, prepress color management, PDF/X and production preflight belong to DesignCraft.
+- Phase 10 3D and expanded workspaces remain research-only pending a concrete use case.
 
 ## Deferred exploration and boundaries
 

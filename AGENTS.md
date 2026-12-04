@@ -9,25 +9,17 @@ in `CLAUDE.md` is authoritative for FireCraft implementation details.
 
 ## Repository facts
 
-- **Canonical project:** this repository, `aliasfoxkde/FireCraft-CraftAnything-Experiment`, is the primary FireCraft application and development history.
-- **Legacy donor:** `aliasfoxkde/FireCraft` is a historical/reference source. Do not merge its history or treat its main branch as the destination. Port selected, verified behavior into this architecture only through reviewed changes.
-- **Direction and migration authorities:** [experiment-first consolidation plan](docs/PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md), [legacy migration register](docs/LEGACY-FIRECRAFT-MIGRATION-REGISTER.md), and [agent handoff](docs/AGENT-HANDOFF-2026-11-26.md).
-
-- FireCraft is a clean-room Rust/egui raster and vector graphics editor.
+- **Current working repository:** `aliasfoxkde/FireCraft-CraftAnything-Experiment` is the active location for the owner-directed FireCraft polish and cleanup pass.
+- **Intended product destination:** the existing `aliasfoxkde/FireCraft` repository is the planned destination after polish and cleanup are accepted. The migration has not happened yet; do not modify its main branch, rewrite its history, or assume it is a donor-only repository unless a specific task authorizes that work.
+- **Migration authority:** the owner decision recorded on 2026-12-04 supersedes the earlier experiment-first destination decision in [PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md](docs/PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md) and [LEGACY-FIRECRAFT-MIGRATION-REGISTER.md](docs/LEGACY-FIRECRAFT-MIGRATION-REGISTER.md). Use [DesignCraft future scope](docs/planning/designcraft-future-scope.md) to understand the intended FireCraft product boundary.
+- FireCraft is a clean-room Rust/egui raster and vector graphics editor focused on the modern Fireworks CS6 workflow. Keep advanced DTP/prepress, RAW/photo development, general-purpose motion/video and broad all-in-one design-suite ideas in the separately scoped DesignCraft research unless the owner explicitly changes the product boundary.
+- Do not create a permanent DesignCraft branch or speculative runtime scaffolding. Use short-lived research/technical-spike branches only when explicitly tasked.
 - The application crate and Cargo commands live in `app/`.
-- Active work and checkboxes belong in [`docs/TASKS.md`](docs/TASKS.md); measured state
-  belongs in [`docs/AUDIT.md`](docs/AUDIT.md); architecture belongs in
-  [`docs/architecture.md`](docs/architecture.md) and [`docs/adr/`](docs/adr/).
-- Keep the user-facing product roadmap in [`docs/PRODUCT_ROADMAP.md`](docs/PRODUCT_ROADMAP.md).
-- Use [`docs/README.md`](docs/README.md) as the documentation map; preserve the directory layout:
-  project/architecture/usage material in `docs/`, GitHub community health files and the generated
-  changelog in `.github/`.
-- GitHub contribution entry points live in `.github/CONTRIBUTING.md`, `.github/SECURITY.md`,
-  `.github/CODE_OF_CONDUCT.md`, `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md`, and
-  `.github/CODEOWNERS`.
-- Do not copy Adobe code, artwork, proprietary assets, or third-party project code into this
-  clean-room repository. Record third-party assets and their licenses in
-  [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
+- Active work and checkboxes belong in [docs/TASKS.md](docs/TASKS.md); measured state belongs in [docs/AUDIT.md](docs/AUDIT.md); architecture belongs in [docs/architecture.md](docs/architecture.md) and [docs/adr/](docs/adr/).
+- Keep the user-facing product roadmap in [docs/PRODUCT_ROADMAP.md](docs/PRODUCT_ROADMAP.md).
+- Use [docs/README.md](docs/README.md) as the documentation map; preserve the directory layout: project/architecture/usage material in `docs/`, GitHub community health files and generated changelog in `.github/`.
+- GitHub contribution entry points live in `.github/CONTRIBUTING.md`, `.github/SECURITY.md`, `.github/CODE_OF_CONDUCT.md`, `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md`, and `.github/CODEOWNERS`.
+- Do not copy Adobe code, artwork, proprietary assets, or third-party project code into this clean-room repository. Record third-party assets and their licenses in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Working rules
 

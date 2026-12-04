@@ -1,5 +1,7 @@
 # FireCraft — Experiment-First Consolidation, Repository Reset, and Product Roadmap
 
+> **Direction superseded — 2026-12-04:** This document records the earlier owner decision that made FireCraft-CraftAnything-Experiment the permanent canonical repository. The owner has since directed that this repository remain the active polish/cleanup workspace and that the product move to the existing [aliasfoxkde/FireCraft](https://github.com/aliasfoxkde/FireCraft) repository after that work is accepted. Treat the historical consolidation assertions below as a snapshot, not current migration authority. Do not modify the destination or merge/overwrite repository histories on the strength of this document. Current direction: [DesignCraft future scope](planning/designcraft-future-scope.md) and [current product roadmap](PRODUCT_ROADMAP.md).
+
 > **Prepared:** 2026-11-26 (America/Chicago).
 > **Canonical repository:** `aliasfoxkde/FireCraft-CraftAnything-Experiment`.
 > **Baseline branch / commit:** `main` at `e415a333f6a474bd738f47bb64d56704d711f1ce`.

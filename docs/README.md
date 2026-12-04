@@ -108,6 +108,13 @@ when its behavior has been checked against the current build.
 - [Legacy migration register](LEGACY-FIRECRAFT-MIGRATION-REGISTER.md) and
   [consolidation plan](PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md).
 
+## Research and future planning
+
+- [Open-source creative software reference catalog](research/graphics-software-reference-catalog.md) — broader application and component inventory, including Pinta, OpenShot, desktop publishing, animation, photo, typography, print and collaboration references.
+- [Feature extraction matrix](research/feature-extraction-matrix.md) — FireCraft versus DesignCraft feature disposition, research priorities and acceptance tests.
+- [DesignCraft future scope](planning/designcraft-future-scope.md) — working concept, product boundary, shared-core criteria and future repository strategy. This is not implementation approval.
+- [Research index](research/reference-projects.md) — existing Fireworks, editor and architecture research.
+
 ## Documentation conventions
 
 - **Feature pages** define behavior, invariants, limitations, and evidence links.

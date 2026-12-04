@@ -95,3 +95,14 @@ These are recommendations for the active FireCraft task board and product roadma
 - The sibling FireCraft checkout was inspected locally at commit `72318ae7`; details are a local-worktree observation and may differ from public `main`.
 - Photopea, Pixlr, Affinity, Adobe Illustrator, Inkscape, `awesome-affinity-designer`, and Palette Studio public pages were reviewed on 2026-11-27. Vendor feature/privacy claims are recorded as vendor claims; hands-on task scenarios are still open. The three user-supplied Affinity-named GitHub accounts were checked for source trust, not executed or security-scanned.
 - Product-stage recommendations and security requirements above are FireCraft-specific analysis inferred from those sources, not claims made by the referenced projects.
+
+
+## Expanded creative-software research — 2026-12-04
+
+The earlier reference study remains a historical snapshot. The broader application inventory and product boundary are maintained in:
+
+- [Open-source creative software reference catalog](graphics-software-reference-catalog.md) — Pinta, LazPaint, OpenShot/libopenshot, PixiEditor, Graphite, illustration/painting and pixel-art editors, DTP/prepress, text engines, photo editors, animation, compositing and collaboration.
+- [Feature extraction matrix](feature-extraction-matrix.md) — specific capabilities, FireCraft versus DesignCraft disposition, research priority and acceptance tests.
+- [DesignCraft future scope](../planning/designcraft-future-scope.md) — future product concept and separation plan.
+
+The owner direction recorded on 2026-12-04 is that this repository remains the active polish/cleanup workspace and the existing [FireCraft repository](https://github.com/aliasfoxkde/FireCraft) is the intended destination after that work is accepted. Older statements in this document or related consolidation snapshots that designate this repository as the permanent destination are historical, not current migration authority. No repository migration is performed by this research update.

@@ -6,18 +6,13 @@ graphics, animation states, live effects, MCP automation, and a portable desktop
 
 > FireCraft is not affiliated with Adobe. It contains no Adobe code.
 
-## Project direction (2026-11-28)
+## Project direction (2026-12-04)
 
-This repository is the **canonical FireCraft project**. The earlier
-[FireCraft repository](https://github.com/aliasfoxkde/FireCraft) is retained as a historical
-source/reference repository. Its useful capabilities, issues and engineering work are being
-audited for selective migration into this codebase; the two application histories are not being
-merged wholesale.
+This repository is the **current FireCraft working repository** for the owner-directed polish and cleanup pass. After that work is accepted, the intended product destination is the existing [aliasfoxkde/FireCraft repository](https://github.com/aliasfoxkde/FireCraft). That migration has not happened yet. Continue normal development here until a reviewed migration plan is approved and the destination is verified.
 
-Start with the [experiment-first consolidation plan](docs/PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md),
-the [legacy migration register](docs/LEGACY-FIRECRAFT-MIGRATION-REGISTER.md), and the
-[agent handoff](docs/AGENT-HANDOFF-2026-11-26.md). The current release and product direction
-remain grounded in this repository's code, tests, tasks and release receipts.
+The two repositories must not be overwritten or merged wholesale. Preserve their histories, tags, releases, unique code, documentation, issues and deployment configuration until a source/destination audit establishes the correct transition method and rollback. The migration planning history in [PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md](docs/PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md) and [LEGACY-FIRECRAFT-MIGRATION-REGISTER.md](docs/LEGACY-FIRECRAFT-MIGRATION-REGISTER.md) contains an earlier direction and is explicitly superseded by the owner decision recorded on 2026-12-04.
+
+FireCraft remains a focused, modern Fireworks CS6-style raster/vector/web-graphics editor. Broader publishing, professional prepress, RAW photo, advanced motion/video and all-in-one studio ideas are recorded as future **DesignCraft** candidates, not commitments to expand FireCraft. See [DesignCraft future scope](docs/planning/designcraft-future-scope.md), the [software reference catalog](docs/research/graphics-software-reference-catalog.md), and the [feature extraction matrix](docs/research/feature-extraction-matrix.md).
 
 ## Download and try FireCraft
 
