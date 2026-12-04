@@ -236,7 +236,7 @@ capability is included in the current product claims.
 
 FireCraft is a focused modern Fireworks CS6-style hybrid raster/vector graphics editor for web graphics, UI assets, illustrations, icons, symbols, pages/states, slices, practical graphics typography and lightweight prototyping. Advanced book/magazine publishing, full prepress, RAW photo development, general-purpose timeline/video production, advanced node compositing and broad presentation/collaboration suites are **DesignCraft candidates**, not commitments to expand FireCraft.
 
-See [DesignCraft future scope](planning/designcraft-future-scope.md), [expanded software reference catalog](research/graphics-software-reference-catalog.md) and [feature extraction matrix](research/feature-extraction-matrix.md). DesignCraft is a provisional name that needs product/trademark/domain/package review. No second application or permanent branch is approved.
+See [DesignCraft future scope](designcraft-future-scope.md), [expanded software reference catalog](../research/graphics-software-reference-catalog.md) and [feature extraction matrix](../research/feature-extraction-matrix.md). DesignCraft is a provisional name that needs product/trademark/domain/package review. No second application or permanent branch is approved.
 
 ### Phase disposition guidance
 

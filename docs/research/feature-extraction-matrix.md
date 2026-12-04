@@ -1,7 +1,7 @@
 # Feature extraction matrix: software references to FireCraft and DesignCraft
 
 **Status:** research-derived planning only. No feature is implemented or approved merely because it appears in this matrix.
-**Related docs:** [software reference catalog](graphics-software-reference-catalog.md), [Fireworks CS6 behavior audit](fireworks-cs6-behavior-audit.md), [canvas tools and effects plan](../CANVAS-TOOLS-AND-EFFECTS-PLAN.md), [feature inventory](../features/README.md).
+**Related docs:** [software reference catalog](graphics-software-reference-catalog.md), [Fireworks CS6 behavior audit](fireworks-cs6-behavior-audit.md), [canvas tools and effects plan](../planning/CANVAS-TOOLS-AND-EFFECTS-PLAN.md), [feature inventory](../features/README.md).
 
 ## Product boundary
 
