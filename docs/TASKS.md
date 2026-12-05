@@ -73,7 +73,7 @@ Each active phase lives in its own file under the [tasks folder](tasks/README.md
 | Phase 51 | [grouped tool click and flyout hit targets](tasks/phase-51-grouped-tool-click-and-flyout-hit-targets.md) | 1 open |
 | Phase 52 | [documentation sanitizer maintenance](tasks/phase-52-documentation-sanitizer-maintenance.md) | 1 open |
 | Phase 53 | [unresolved product interaction complaints (2026-11-28)](tasks/phase-53-unresolved-product-interaction-complaints.md) | 6 open |
-| Phase 54 | [interaction polish, themes, export & AI intelligence (2026-11-30)](tasks/phase-54-interaction-polish-themes-export-ai-intelligence.md) | blocked |
+| Phase 54 | [interaction polish, themes, export & AI intelligence (2026-11-30)](tasks/phase-54-interaction-polish-themes-export-ai-intelligence.md) | 1 open |
 | Reference | [Carried over from ROADMAP.md (unchecked there, tracked here)](tasks/carried-over-from-roadmap-md-unchecked-there-tracked-here.md) | blocked |
 | Reference | [Completed in the 2026-11-25 GUI / architecture pass](tasks/completed-in-the-2026-11-25-gui-architecture-pass.md) | done |
 | Reference | [Open GUI defects found by the 2026-11-25 review](tasks/open-gui-defects-found-by-the-2026-11-25-review.md) | done |
