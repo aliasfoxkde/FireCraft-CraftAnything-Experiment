@@ -60,7 +60,7 @@ Each active phase lives in its own file under the [tasks folder](tasks/README.md
 | Phase 40 | [v0.3.5 path-join reliability release](tasks/phase-40-v0-3-5-path-join-reliability-release.md) | 1 open |
 | Phase 41 | [post-release correctness and audit closure](tasks/phase-41-post-release-correctness-and-audit-closure.md) | 2 open |
 | Phase 42 | [post-v0.3.5 audit and marketing-site publication](tasks/phase-42-post-v0-3-5-audit-and-marketing-site-publication.md) | 3 open |
-| Phase 43 | [v0.3.6 raster export reliability release](tasks/phase-43-raster-export-reliability-release.md) | 1 open |
+| Phase 43 | [v0.3.6 raster export reliability release](tasks/phase-43-v0-3-6-raster-export-reliability-release.md) | 1 open |
 | Phase 44 | [interaction regressions and collapsed Tools rail](tasks/phase-44-interaction-regressions-and-collapsed-tools-rail.md) | 6 open |
 | Phase 45 | [v0.3.7 cross-platform review release](tasks/phase-45-v0-3-7-cross-platform-review-release.md) | 2 open |
 | Phase 46 | [documentation map and visual workflow evidence](tasks/phase-46-documentation-map-and-visual-workflow-evidence.md) | 6 open |
