@@ -1,8 +1,8 @@
 # Legacy FireCraft → Experiment Repository Migration Register
 
 > **Prepared:** 2026-11-26 (America/Chicago).
-> **Target repository:** `aliasfoxkde/FireCraft-CraftAnything-Experiment`.
-> **Donor/reference repository:** `aliasfoxkde/FireCraft`.
+> **Target repository:** \`aliasfoxkde/FireCraft-CraftAnything-Experiment\`.
+> **Donor/reference repository:** \`aliasfoxkde/FireCraft\`.
 > **Companion plan:** [PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md](../planning/PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md).
 > **Rule:** this is an audit/disposition register, not authorization to mass-transfer, close or delete anything.
 
@@ -31,10 +31,10 @@ Do not close any issue on the basis of the preliminary classification below. Rea
 | Item | Audit observation |
 |---|---|
 | Repository | [FireCraft-CraftAnything-Experiment](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment) |
-| Default branch | `main` |
-| Audited main SHA | `e415a333f6a474bd738f47bb64d56704d711f1ce` |
-| Application version | `0.3.0` |
-| Visible remote branches | `main`, `fix/version-only-release-title` |
+| Default branch | \`main\` |
+| Audited main SHA | \`e415a333f6a474bd738f47bb64d56704d711f1ce\` |
+| Application version | \`0.3.0\` |
+| Visible remote branches | \`main\`, \`fix/version-only-release-title\` |
 | Open issues | 0 returned by GitHub issue search |
 | Open PRs | [#13](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment/pull/13) |
 | Latest observed public release | [v0.3.0](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment/releases/tag/v0.3.0) |
@@ -60,7 +60,7 @@ PR #13 is **20 files, +787/-249, two commits ahead and zero behind main** at the
 
 These are names observed at the preparation snapshot. Refresh every ref before any action:
 
-```text
+\`\`\`text
 audit/parity-hardening-2026-11-22
 climb/C4.08-selective-jpeg
 climb/C8.04-missing-docs-campaign
@@ -82,7 +82,7 @@ main
 release/v0.2.5
 review/post-mvp-execution
 temp/consolidation
-```
+\`\`\`
 
 Do not delete any of these from the legacy repository during this reset. Establish whether each branch has unique commits, an open/closed PR, active local worktree, stash, release dependency, or useful provenance. Keep any historical release branches/tags needed to reproduce v0.2.x.
 
@@ -92,17 +92,15 @@ Do not delete any of these from the legacy repository during this reset. Establi
 
 | PR | Branch | Current state at audit | Disposition |
 |---|---|---|---|
-| [#186](https://github.com/aliasfoxkde/FireCraft/pull/186) | `temp/consolidation` | Closed, unmerged | Do not reopen/merge wholesale. Compare its unique production-readiness, WASM CDN, shell extraction, release and docs changes against the experiment. Port only justified behavior/specs. |
-| [#187](https://github.com/aliasfoxkde/FireCraft/pull/187) | `feat/experiment-merge` | Closed, unmerged | The original experiment integration attempt is historical. Compare its diff with the current experiment `main` and PR #13; do not assume it is still the best or newest experiment snapshot. |
-| [#188](https://github.com/aliasfoxkde/FireCraft/pull/188) | `docs/firecraft-v1-consolidation-handoff` | Open | Written for the former direction (merging into the root FireCraft repo). This register and the experiment-first plan supersede that strategy. After owner review, close #188 as superseded with a link to this repository's canonical plan. Do not merge it into the donor merely to preserve the old direction. |
+| [#186](https://github.com/aliasfoxkde/FireCraft/pull/186) | \`temp/consolidation\` | Closed, unmerged | Do not reopen/merge wholesale. Compare its unique production-readiness, WASM CDN, shell extraction, release and docs changes against the experiment. Port only justified behavior/specs. |
+| [#187](https://github.com/aliasfoxkde/FireCraft/pull/187) | \`feat/experiment-merge\` | Closed, unmerged | The original experiment integration attempt is historical. Compare its diff with the current experiment \`main\` and PR #13; do not assume it is still the best or newest experiment snapshot. |
+| [#188](https://github.com/aliasfoxkde/FireCraft/pull/188) | \`docs/firecraft-v1-consolidation-handoff\` | Open | Written for the former direction (merging into the root FireCraft repo). This register and the experiment-first plan supersede that strategy. After owner review, close #188 as superseded with a link to this repository's canonical plan. Do not merge it into the donor merely to preserve the old direction. |
 
 The old PR heads are not complete substitutes for the experiment's current branch. Preserve the full patches and commits until the unique-change mapping is complete.
 
----
-
 ## 4. Legacy open issue inventory — 31 issues
 
-The issue numbers and titles below were returned by GitHub search on 2026-11-26. The suggested disposition is **preliminary**. Confirm current state, full comments, successor tasks, tests, code and owner intent before closing or creating new issues.
+The issue numbers and titles below were returned by GitHub search on 2026-11-26. The suggested disposition is **preliminary**. Confirm current state, full comments, linked PRs/tasks, tests, code and owner intent before closing or creating new issues.
 
 | Legacy issue | Subject | Preliminary target decision | Evidence / next action |
 |---|---|---|---|
@@ -128,103 +126,76 @@ The issue numbers and titles below were returned by GitHub search on 2026-11-26.
 | [#59](https://github.com/aliasfoxkde/FireCraft/issues/59) | Windows portable ZIP clean-VM smoke | VERIFY IN TARGET | Windows ZIP exists in v0.3.0. Test downloaded package on clean Windows 11; Wine is not a replacement for native acceptance. |
 | [#60](https://github.com/aliasfoxkde/FireCraft/issues/60) | Windows installer lifecycle/upgrade/uninstall | RE-SCOPE / DEFER | v0.3.0 exposes a portable ZIP, not an MSI/Inno Setup installer. Decide whether a formal installer is a 1.x requirement; if so create a bounded target issue. |
 | [#61](https://github.com/aliasfoxkde/FireCraft/issues/61) | Windows ARM64 assessment | DEFER / ASSESS | Not in the observed release. Assess demand and dependency/runner viability before promising support. |
-| [#62](https://github.com/aliasfoxkde/FireCraft/issues/62) | macOS packaging script and both architectures | VERIFY IN TARGET | Universal DMG/ZIP exists. Inspect `lipo -info`, package metadata and release workflow receipt for both slices. |
-| [#63](https://github.com/aliasfoxkde/FireCraft/issues/63) | macOS app bundle and DMG metadata | VERIFY IN TARGET | Inspect the downloaded app/DMG identity, icon, bundle metadata, file handling and checksum. Signing/notarization remain separate. |
 | [#64](https://github.com/aliasfoxkde/FireCraft/issues/64) | macOS native install/launch and workflow | VERIFY / BLOCKED ON HOST | Build/package presence is not interactive macOS acceptance. Test drag-to-Applications, launch, open/edit/save/export, replacement and removal on supported macOS. |
 | [#65](https://github.com/aliasfoxkde/FireCraft/issues/65) | Android feasibility decision | DEFER / FEASIBILITY GATE | Experiment is a desktop + WASM app; no native Android target was observed. Keep this as a decision only until toolkit, lifecycle, file access and touch interaction are proven. |
 | [#66](https://github.com/aliasfoxkde/FireCraft/issues/66) | Native Android port | DO NOT START WITHOUT #65 | No native target/receipt. Do not copy a web wrapper and call it a native port. |
-| [#80](https://github.com/aliasfoxkde/FireCraft/issues/80) | Quality ratchet, edge tests, coverage and docs | PORT / RECONCILE | Experiment has coverage and test gates. Compare acceptance to its 67–68% measured baselines; port any unique property/corpus tests with provenance. No blanket 99% claim. |
-| [#95](https://github.com/aliasfoxkde/FireCraft/issues/95) | AVIF decode | DEFER / FEATURE BACKLOG | Verify the target codecs and WASM size budget. Prioritize only after a user-demand and compatibility review. |
-| [#96](https://github.com/aliasfoxkde/FireCraft/issues/96) | Windows MSVC build and Inno Setup installer | PARTIAL / RE-SCOPE | v0.3.0 Windows build and ZIP exist; no installer was listed. Merge acceptance with #3/#31/#59/#60 after confirming whether a formal installer is required. |
-| [#126](https://github.com/aliasfoxkde/FireCraft/issues/126) | GitForge runner throughput and infrastructure timeouts | EXTERNAL / DO NOT MIGRATE | Old pipeline/runner operation. Transfer/link to the infrastructure owner; retain in FireCraft only if current target CI can reproduce the failure. |
 
 ### 4.1 How to complete the ticket transfer
 
-For each of the 31 rows:
-1. Re-fetch the issue and all comments; confirm it remains open and inspect linked tasks/PRs.
-2. Search the experiment code, docs, tests, PRs and current releases.
-3. Verify whether the acceptance criteria are already met.
-4. If unfinished and still wanted, create one canonical issue in this repository with updated scope and direct link to the legacy ticket.
-5. Carry over unique requirements, reproduction details and test data; do not copy stale descriptions verbatim.
-6. Add the new issue URL to the old ticket and explain whether it remains open, is transferred, closed completed, or closed superseded.
-7. Close only after the new record is live or acceptance is demonstrably complete.
-8. Update `docs/TASKS.md` and the migration register in the same reviewed PR.
-
-Keep a final summary of counts by outcome: completed, migrated, superseded, deferred, blocked, external, and not planned.
-
----
+For each current donor issue/PR:
+1. Read the full issue body, comments, labels, linked PRs, commits and relevant files.
+2. Search the canonical target source and existing Phase/task files for the actual behavior.
+3. Verify the current target with tests or a reproducible UI workflow.
+4. Choose one final disposition: verified in target, port behavior, port selected source, reference only, defer, external/do not migrate, duplicate/superseded or not planned.
+5. If target work remains, create one canonical target task with a clear acceptance test and link back to the donor issue.
+6. Close or transfer the donor issue only after successor evidence or actual acceptance exists.
+7. Do not copy every donor issue into the target issue tracker.
 
 ## 5. Feature migration matrix
 
-| Capability from legacy | Experiment state to verify | Recommended action |
-|---|---|---|
-| Fireworks `.fw.png` binary layout, mkTS/mkBT tiles, unknown-node round-trip | Experiment stores project data in iTXt and documents a layered PNG workflow | P0 external-file compatibility investigation; preserve experiment document model and adapt format layer |
-| 257-command shared engine catalogue / 356-verb CS6 DOM matrix | Experiment documents 68 commands and 36 tools | Do not chase count parity. Build a behavior-level matrix and port only demanded commands |
-| ExtendScript host / scripting DOM | No equivalent full legacy host documented as shipped in experiment | P2/P3; threat model and API ADR before implementation |
-| Advanced PSD/PSB I/O and raster codecs | Experiment uses image crate for common raster formats and its own SVG/HTML paths | Build a format fidelity matrix; port selective mature codecs with corpus tests |
-| Compositor, masks, advanced filters, onion-skin | Experiment has live effects/filters, but full legacy compositor breadth is not assumed | Compare visual output and undo semantics; port selected algorithms only |
-| Web export (HTML/CSS/sprites/slices/hotspots) | Experiment's release/docs emphasize editor, CLI/MCP and basic SVG/HTML export | P2 candidate; define an end-to-end asset handoff workflow |
-| History journal/replay | Experiment has undo/redo and command operations; legacy has deeper journal/history APIs | Compare requirements; add persistent history only if it solves a real user need |
-| CLI/MCP | Experiment already includes both | Keep existing target APIs; port only missing command semantics or reliability improvements |
-| Browser bridge / WebOS host integration | Experiment has WASM build; no legacy host equivalence should be assumed | Stabilize browser app first; then adopt a versioned host bridge |
-| Cloud/site/release workflow | Legacy repo contains a marketing `site/`, Cloudflare work and a large release plan | Audit as donor; deploy separately from the experiment's WASM build |
-| Feedback loop and diagnostics | Legacy has `docs/FEEDBACK-LOOP.md`; experiment Phase 23.4 is open | Port the zero-token/privacy contract, update repo destinations and implement in experiment |
-| In-app update discovery | Legacy release plan contains update ideas; experiment roadmap requests update checks | Keep opt-in/manual update behavior; no silent install or client-embedded credentials |
-| Accessibility and UI parity | Legacy has CS6-PARITY and accessibility decisions; experiment has `docs/A11Y.md` | Use both as checklists; re-measure against experiment UI and mark unsupported behaviors honestly |
+The donor's 257 command IDs and documented CS6 verb parity are not proof of GUI completeness. Use the same workflow-level standard in the target.
+
+| Feature group | Verify in target | Candidate donor value | Required acceptance |
+|---|---|---|---|
+| Fireworks PNG | Layered iTXt is target's current format | \`fwpng\`, \`doc::fwmap\`, \`mkTS\`/\`mkBT\`, unknown nodes | External source files open/edit/save/reopen; opaque data preserved; visual parity measured |
+| Raster | Paint, retouch, selection and bitmap object behavior need feature-by-feature verification | Raster store, masks, pixel operations, clipboard and filters | Source-pixel mapping, clipping, selection, undo, cache invalidation and export |
+| Vector | Paths, handles, transforms and booleans exist in varying depth | Geometry/path algorithms and boolean cases | Gesture sequences, edge cases, modifier/focus behavior and editable save/reopen |
+| Text | Existing text editing and formatting are not universal typography parity | Text shaping/layout behavior and test vectors | Font, baseline, line breaking, text edits, exports and missing-font behavior |
+| Effects | Existing live effect surface is not assumed equivalent | Compositor, masks, effect ordering and blend math | Reference images, alpha edges, effects, undo and export |
+| Pages/states/symbols | Verify all persisted workflows | Advanced shared layers, symbol/nine-slice semantics | Multi-page save/reopen and export correctness |
+| Import/export | Verify per format; don't infer from enum names | Additional codecs and native file parsing | Capability table, real-world corpus, metadata, alpha, frames, color/profile and errors |
+| Automation | CLI/MCP available; workflow parity remains a test requirement | Command catalog, scripting and journal patterns | One operation implementation and consistent validation/errors across surfaces |
+| WebOS | Host bridge exists | Legacy WebOS contract and integration cases | Versioned messages, origin checks, lifecycle, save and export receipts |
+
+## 6. Evidence and source references to retain
+
+### Experiment target
+- \`AGENTS.md\`, \`CLAUDE.md\`, \`docs/architecture.md\`, \`docs/adr/\`.
+- \`docs/TASKS.md\`, Phase 33 and Phase 38 task files, \`docs/PROGRESS.md\`.
+- \`docs/planning/PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md\`.
+- \`docs/history/LEGACY-FIRECRAFT-MIGRATION-REGISTER.md\`.
+- \`app/src/doc.rs\`, \`formats.rs\`, \`persistence.rs\`, \`app.rs\`, \`canvas.rs\`, \`layout.rs\`, \`menus.rs\`, \`mcp.rs\`.
+- \`app/tests/\`, test fixtures, workflow receipts and release manifests.
+
+### Legacy donor
+- \`crates/fwpng/\`, \`crates/doc/\`, \`crates/io/\`, \`crates/engine/\`, \`crates/compose/\`, \`crates/raster/\`, \`crates/filters/\`, \`crates/vector/\`, \`crates/geom/\`, \`crates/text/\`, \`crates/color/\`, \`crates/scripting/\`, \`crates/webexport/\`, \`crates/app-cli/\`.
+- Donor docs on Fireworks PNG structure, CS6 behavior, parity, command semantics, tests and format constraints.
+- Donor commits, test fixtures and exact source SHAs must accompany any selected port.
 
 ---
 
-## 6. Experiment task-ledger issues that must be reconciled
+## 7. Status refresh — 2026-12-07
 
-The experiment's own TASKS snapshot contains 168 checkboxes: 100 marked complete, 66 open, and two blocked. It already has more than enough future scope; do not create a competing task board.
+This addendum refreshes the 2026-11-26 historical snapshot without rewriting it.
 
-Important current tasks/workstreams:
-- Phase 21.5–21.6: CS6 menu/tool visuals and remaining splash/canvas-focus/clipboard/file-dialog defects.
-- Phase 22.7: reconcile PRs, branches, issues, workflow runs and stale docs.
-- Phase 22.8: publish local tutorials to the GitHub Wiki and verify canonical links.
-- Phase 22.9: define measured coverage goals and accessibility/docs metrics; current coverage is far below the aspirational 99%.
-- Phase 23: autosave/recovery, clipboard, in-app feedback, updates, file dialogs.
-- Phase 24: help, search, keyboard and accessibility.
-- Phase 25: extension API, local manager and catalog.
-- Phase 26: brushes, stylus/touch and mobile exploration.
-- Phase 27: photo/RAW/HDR, animation/video and optional AI/compute integrations.
-- Phase 28: CI/repo/release/site/deployment and old-repo reconciliation.
-- Phase 29: v0.3.0 release assets, workflow and native-user validation; its unchecked state must be reconciled against the already-published v0.3.0 tag and receipts.
-- Phase 30: sample design, safe in-app terminal threat model, advanced Intelligence capabilities and independent quality metrics.
-- Phase 31: extension ecosystem, with research/info page complete but API/runtime/catalog implementation still open.
+### Canonical target
+- Current observed \`main\` SHA: [\`323c0609\`](https://github.com/aliasfoxkde/FireCraft-CraftAnything-Experiment/commit/323c0609140fe666d7b97591635d621c39aeb184).
+- Repository tree inspected: 977 entries, 727 files and 54 Rust files.
+- Open target PR query at review time returned none. Branches include main, release preparation and active planning/handoff branches; this is a remote inventory only, not proof of local worktree state.
+- Existing target architecture remains one application crate; there is no reason to merge the old workspace as a product architecture.
+- New plan branch: \`plan/consolidated-app-implementation-2026-12\`.
 
-The exact task ledger on the target branch remains the authority. Re-run checkbox counts after PR #13 and the new reset plan are integrated.
+### Legacy donor
+- Current observed donor \`main\` SHA: [\`8ea41ee6\`](https://github.com/aliasfoxkde/FireCraft/commit/8ea41ee651f0d778a087dff47e8ecf89e84ee10f).
+- Donor main still contains two separate Rust application trees: root workspace \`crates/*\` + \`web/\`, and excluded standalone \`app/\` with a separate lockfile.
+- Donor release workflows build Linux artifacts from the root workspace while Windows/macOS/WASM use the standalone \`app/\`. This is a platform divergence risk and confirms why the donor is not the canonical target.
+- The donor has a newer set of legacy issues/branches than the original 2026-11-26 inventory. Refresh all issue, PR and branch state before any disposition; this addendum is not permission to delete or close them.
+- Donor package license metadata differs by tree (root workspace Apache-2.0, nested standalone app MIT) and decompiler/provenance notes remain an unresolved review item.
 
----
+### New canonical execution references
+- [Consolidated App Implementation Plan](../planning/CONSOLIDATED-APP-IMPLEMENTATION-PLAN-2026-12.md)
+- [Phase 55 — Consolidated app and legacy donor integration](../tasks/phase-55-consolidated-app-and-legacy-donor-integration.md)
+- [Consolidation Agent Handoff](CONSOLIDATION-AGENT-HANDOFF-2026-12-07.md)
+- [Consolidation baseline and donor analysis](../research/consolidation-baseline-and-legacy-donor-analysis-2026-12-07.md)
 
-## 7. Evidence and source references to retain
-
-### Experiment sources
-- `AGENTS.md`, `CLAUDE.md`.
-- `docs/audits/AUDIT-2026-11-25.md`, `docs/audits/AUDIT-2026-11-26.md`.
-- `docs/architecture.md`, `docs/audits/architecture-review-2026-11-26.md`, `docs/adr/`.
-- `docs/planning/PLAN.md`, `docs/TASKS.md`, `docs/PROGRESS.md`, `docs/planning/PRODUCT_ROADMAP.md`.
-- `docs/features/`, `docs/tutorials/`, `docs/A11Y.md`.
-- `docs/build-release.md`, `.github/workflows/`, `scripts/package-*.sh`, `scripts/version.sh`, `scripts/ci-local.sh`.
-
-### Legacy sources to read as needed
-- `docs/CS6-PARITY.md`, `docs/FEATURES.md`, `docs/PLANNING.md`, `docs/POST-MVP-ROADMAP.md`, `docs/PRODUCT-UX-ROADMAP.md`.
-- `docs/RELEASE-ENGINEERING-PLAN.md`, `docs/RELEASING.md`, `docs/ARTIFACT-MATRIX.md`, `docs/TOOLCHAINS.md`.
-- `docs/FEEDBACK-LOOP.md`, `docs/MARKETING-SITE-ROADMAP.md`, `docs/WEBOS-PLATFORM-INTEGRATION.md`, `docs/WEBOS.md`.
-- `crates/doc`, `crates/fwpng`, `crates/engine`, `crates/io`, `crates/compose`, `crates/vector`, `crates/scripting`, `crates/webexport`, `crates/app-cli`.
-
-Do not copy any Adobe code/assets or material with incompatible licensing. Keep the clean-room boundary and update THIRD-PARTY-NOTICES if any permitted dependency or asset is imported.
-
-## 8. Completion checklist
-
-- [ ] Experiment-first direction is reflected in README, AGENTS, CLAUDE, PLAN and PRODUCT_ROADMAP.
-- [ ] PR #13 is reviewed by changed file, tests and workflow evidence.
-- [ ] Experiment branch/worktree/stash inventory is current.
-- [ ] Legacy repo's 31 open issues each have a final disposition and linked evidence.
-- [ ] Legacy PRs #186/#187/#188 have an intentional final state.
-- [ ] All 21 legacy remote branches are classified and preserved or safely archived/deleted only after owner review.
-- [ ] `.fw.png` compatibility matrix and external-file corpus exist.
-- [ ] Legacy feature donor map is complete and each item has a target disposition.
-- [ ] New canonical issues are created only for still-relevant work; no duplicates.
-- [ ] Experiment TASKS/PRODUCT_ROADMAP/PROGRESS and release docs match current evidence.
-- [ ] Public release, platform, site, wiki and feedback gaps are recorded as actionable tasks.
+Phase 55 is a detailed engineering expansion of the existing Phase 33 direction. It does not replace the migration register or authorize batch code/issue/branch migration.
