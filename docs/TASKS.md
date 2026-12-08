@@ -56,7 +56,7 @@ Each active phase lives in its own file under the [tasks folder](tasks/README.md
 | Phase 36 | [v0.3.3 clipboard fix and review release](tasks/phase-36-v0-3-3-clipboard-fix-and-review-release.md) | 1 open |
 | Phase 37 | [Tool navigation](tasks/phase-37-tool-navigation.md) | 8 open |
 | Phase 38 | [Architecture opportunities from the 2026-11-27 review](tasks/phase-38-architecture-opportunities-from-the-2026-11-27-review.md) | 6 open |
-| Phase 39 | [v0.3.4 hidden-layer eraser fix and review release](tasks/phase-39-hidden-layer-eraser-fix-and-review-release.md) | 2 open |
+| Phase 39 | [v0.3.4 hidden-layer eraser fix and review release](tasks/phase-39-v0-3-4-hidden-layer-eraser-fix-and-review-release.md) | 2 open |
 | Phase 40 | [v0.3.5 path-join reliability release](tasks/phase-40-path-join-reliability-release.md) | 1 open |
 | Phase 41 | [post-release correctness and audit closure](tasks/phase-41-post-release-correctness-and-audit-closure.md) | 2 open |
 | Phase 42 | [post-v0.3.5 audit and marketing-site publication](tasks/phase-42-post-v0-3-5-audit-and-marketing-site-publication.md) | 3 open |
