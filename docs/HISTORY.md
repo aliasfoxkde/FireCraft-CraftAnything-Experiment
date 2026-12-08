@@ -6,4 +6,5 @@ Historical records: dated handoffs, migration registers, and prior snapshots. Th
 |----------|-----------|
 | [AGENT-HANDOFF-2026-11-26.md](history/AGENT-HANDOFF-2026-11-26.md) | Handoff that opened the current cleanup/consolidation pass: the plan, the register, and the operating sequence. |
 | [SUPPORT-FEEDBACK-PIPELINE-HANDOFF-2026-11-27.md](history/SUPPORT-FEEDBACK-PIPELINE-HANDOFF-2026-11-27.md) | Handoff for the support/feedback pipeline work. |
+| [CONSOLIDATION-AGENT-HANDOFF-2026-12-07.md](history/CONSOLIDATION-AGENT-HANDOFF-2026-12-07.md) | Copy/paste execution contract for the consolidated app and Phase 55 program. |
 | [LEGACY-FIRECRAFT-MIGRATION-REGISTER.md](history/LEGACY-FIRECRAFT-MIGRATION-REGISTER.md) | Legacy FireCraft donor capability/ticket mapping: what was ported, from where, and what remains open. |
