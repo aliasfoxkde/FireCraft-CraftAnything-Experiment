@@ -4,7 +4,7 @@ This is the documentation map. Each page links to deeper, focused docs — the r
 [README](../README.md) is the product overview. Every page is focused on a reader question; add a
 new page instead of expanding a broad one.
 
-> **Hosted guide:** [Browse the FireCraft documentation site](https://aliasfoxkde.github.io/FireCraft-CraftAnything-Experiment/documentation/) for searchable navigation, featured guides, and rendered articles. The same site is bundled with the WebAssembly editor at `/documentation/`.
+> **Hosted guide:** [Browse the FireCraft documentation site](https://aliasfoxkde.github.io/FireCraft-CraftAnything-Experiment/documentation/) for searchable navigation, featured guides, and rendered articles. The same site is bundled with the WebAssembly editor at \`/documentation/\`.
 
 ## Product and releases
 
@@ -59,6 +59,7 @@ new page instead of expanding a broad one.
 - [Planning index](PLANNING.md) — all plans, roadmaps, and inputs with short descriptions.
 - [Root plan](planning/PLAN.md) — phase ordering, exit criteria, and risk.
 - [Consolidation plan](planning/PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md) — which repo is primary.
+- [Consolidated app implementation plan](planning/CONSOLIDATED-APP-IMPLEMENTATION-PLAN-2026-12.md) — dependency-ordered architecture, compatibility, state, refactoring and release program.
 - [Legacy migration register](history/LEGACY-FIRECRAFT-MIGRATION-REGISTER.md) — donor capability/ticket mapping.
 - [Two-agent implementation plan](planning/FIRECRAFT_IMPLIMENTATION.md) — FireCraft quality gates + WebOS iframe fix + host protocol.
 - [Owner development brief](planning/FIRECRAFT_DEV_PLANNING.md) — improvements, features, and process.
@@ -75,6 +76,7 @@ new page instead of expanding a broad one.
 ## Research and history
 
 - [Research index](RESEARCH.md) — reference audits and triage notes.
+- [Consolidation baseline and legacy donor analysis](research/consolidation-baseline-and-legacy-donor-analysis-2026-12-07.md) — exact-SHA source/CI findings, target topology, donor capability gaps and PNG compatibility research.
 - [History index](HISTORY.md) — dated handoffs and registers.
 - [Fireworks CS6 behavior audit](research/fireworks-cs6-behavior-audit.md) — observed CS6 expectations vs. implementation.
 - [Reference gap audit](audits/FIREWORKS-REFERENCE-GAP-AUDIT-2026-11-28.md) — observed gaps vs. current behavior.
