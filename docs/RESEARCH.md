@@ -5,6 +5,7 @@ Research and analysis documents: external references, audits of comparable tools
 | Document | What it is |
 |----------|-----------|
 | [fireworks-cs6-behavior-audit.md](research/fireworks-cs6-behavior-audit.md) | CS6 behavioral reference audit. |
+| [consolidation-baseline-and-legacy-donor-analysis-2026-12-07.md](research/consolidation-baseline-and-legacy-donor-analysis-2026-12-07.md) | Exact-SHA source topology, technical debt, donor capability analysis and PNG format research. |
 | [photocraft-vectorcraft-reference-audit-2026-11-30.md](research/photocraft-vectorcraft-reference-audit-2026-11-30.md) | PhotoCraft/VectorCraft reference audit. |
 | [emberframe-bonbon-audit.md](research/emberframe-bonbon-audit.md) | EmberFrame/Bonbon reference audit. |
 | [github-actions-triage.md](research/github-actions-triage.md) | GitHub Actions triage notes. |
