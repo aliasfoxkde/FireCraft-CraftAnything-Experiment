@@ -18,6 +18,9 @@ and test review.
 Read the [experiment-first consolidation plan](docs/planning/PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md),
 [legacy migration register](docs/history/LEGACY-FIRECRAFT-MIGRATION-REGISTER.md), and
 [agent handoff](docs/history/AGENT-HANDOFF-2026-11-26.md) before starting cross-repository work.
+For the current application consolidation, follow the [implementation plan](docs/planning/CONSOLIDATED-APP-IMPLEMENTATION-PLAN-2026-12.md),
+[Phase 55 task sequence](docs/tasks/phase-55-consolidated-app-and-legacy-donor-integration.md), and
+[copy/paste agent handoff](docs/history/CONSOLIDATION-AGENT-HANDOFF-2026-12-07.md).
 
 ## Where the truth lives
 
