@@ -11,6 +11,7 @@ Plans, roadmaps, and inputs: the documents that lay out direction, phases, and s
 | [FIRECRAFT_DEV_PLANNING.md](planning/FIRECRAFT_DEV_PLANNING.md) | Owner's development brief: improvements, features, design notes, and process ask. |
 | [FIRECRAFT_IMPLIMENTATION.md](planning/FIRECRAFT_IMPLIMENTATION.md) | Two-agent implementation plan: FireCraft quality gates + WebOS iframe-origin fix + host protocol integration. |
 | [PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md](planning/PRIMARY-REPO-RESET-AND-CONSOLIDATION-PLAN.md) | Consolidation plan: which repo is primary, what is merged, what is kept. |
+| [CONSOLIDATED-APP-IMPLEMENTATION-PLAN-2026-12.md](planning/CONSOLIDATED-APP-IMPLEMENTATION-PLAN-2026-12.md) | Dependency-ordered app consolidation, format compatibility, state/undo integrity, modularization and release program. |
 | [QUALITY-AND-WEBOS-ROADMAP-2026-11-27.md](planning/QUALITY-AND-WEBOS-ROADMAP-2026-11-27.md) | Quality-and-WebOS roadmap (2026-11-27, dated snapshot). |
 | [WEBOS-HOST-INTEGRATION.md](planning/WEBOS-HOST-INTEGRATION.md) | WebOS host integration plan. |
 | [CANVAS-TOOLS-AND-EFFECTS-PLAN.md](planning/CANVAS-TOOLS-AND-EFFECTS-PLAN.md) | Canvas tools and effects plan. |
