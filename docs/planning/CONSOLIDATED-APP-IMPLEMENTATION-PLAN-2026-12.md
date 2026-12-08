@@ -8,7 +8,7 @@
 > **Legacy donor:** \`aliasfoxkde/FireCraft\`  
 > **Companion task file:** [Phase 55 — Consolidated app and legacy donor integration](../tasks/phase-55-consolidated-app-and-legacy-donor-integration.md)  
 > **Agent handoff:** [Consolidation agent handoff](../history/CONSOLIDATION-AGENT-HANDOFF-2026-12-07.md)  
-> **Evidence baseline:** [Consolidation baseline and legacy donor analysis](../research/consolidation-baseline-and-donor-analysis-2026-12-07.md)
+> **Evidence baseline:** [Consolidation baseline and legacy donor analysis](../research/consolidation-baseline-and-legacy-donor-analysis-2026-12-07.md)
 
 ---
 
