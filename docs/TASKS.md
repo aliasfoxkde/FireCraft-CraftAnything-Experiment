@@ -4,27 +4,25 @@ Single source of truth for **open** work. Plan and rationale: [PLAN.md](planning
 [AUDIT.md](audits/AUDIT-2026-11-25.md). Completed polish pass and its history: [ROADMAP.md](planning/ROADMAP.md).
 Dated log of what actually changed: [PROGRESS.md](PROGRESS.md).
 
-Legend: `[ ]` todo · `[~]` blocked (needs a decision or external access) · `[x]` done.
+Legend: \`[ ]\` todo · \`[~]\` blocked (needs a decision or external access) · \`[x]\` done.
 Every task names its proof. A task without proof is not done.
 
 ## Definition of done
 
-- `cargo fmt --all -- --check`, `cargo clippy --all-targets -- -D warnings`, `cargo test` pass in `app/`.
+- \`cargo fmt --all -- --check\`, \`cargo clippy --all-targets -- -D warnings\`, \`cargo test\` pass in \`app/\`.
 - The behavior has a test at its seam, or a documented reason it cannot have one.
 - Affected docs updated; no new claim without evidence.
 - One commit, conventional message, plus a [PROGRESS.md](PROGRESS.md) line.
 
 ## Decisions outstanding
 
-- [x] **D1** MIT, with an Adobe trademark disclaimer (`LICENSE`).
-- [x] **D2** `0.3.0`: this pass adds release engineering and evidence, not a small patch.
-- [x] **D3** Keep `checks/` as evidence and `investigation.cany/` as the CS6 mechanic record; both are excluded from bundles and the docs gate, and are never shipped. No deletion without owner approval.
+- [x] **D1** MIT, with an Adobe trademark disclaimer (\`LICENSE\`).
+- [x] **D2** \`0.3.0\`: this pass adds release engineering and evidence, not a small patch.
+- [x] **D3** Keep \`checks/\` as evidence and \`investigation.cany/\` as the CS6 mechanic record; both are excluded from bundles and the docs gate, and are never shipped. No deletion without owner approval.
 - [x] **D4** No Windows desktop available in this environment; GNU binary built and inspected, behaviour recorded as unverified where a real shell is needed.
 - [x] **D5** Deferred: Phase 20 features (AVIF/HEIC, PSD/AI, Bridge, animation timeline, video) are out of this milestone; ADRs record the decision.
 
 ---
-
-
 
 ## Phase files
 
@@ -58,11 +56,11 @@ Each active phase lives in its own file under the [tasks folder](tasks/README.md
 | Phase 36 | [v0.3.3 clipboard fix and review release](tasks/phase-36-v0-3-3-clipboard-fix-and-review-release.md) | 1 open |
 | Phase 37 | [Tool navigation](tasks/phase-37-tool-navigation.md) | 8 open |
 | Phase 38 | [Architecture opportunities from the 2026-11-27 review](tasks/phase-38-architecture-opportunities-from-the-2026-11-27-review.md) | 6 open |
-| Phase 39 | [v0.3.4 hidden-layer eraser fix and review release](tasks/phase-39-v0-3-4-hidden-layer-eraser-fix-and-review-release.md) | 2 open |
-| Phase 40 | [v0.3.5 path-join reliability release](tasks/phase-40-v0-3-5-path-join-reliability-release.md) | 1 open |
+| Phase 39 | [v0.3.4 hidden-layer eraser fix and review release](tasks/phase-39-hidden-layer-eraser-fix-and-review-release.md) | 2 open |
+| Phase 40 | [v0.3.5 path-join reliability release](tasks/phase-40-path-join-reliability-release.md) | 1 open |
 | Phase 41 | [post-release correctness and audit closure](tasks/phase-41-post-release-correctness-and-audit-closure.md) | 2 open |
 | Phase 42 | [post-v0.3.5 audit and marketing-site publication](tasks/phase-42-post-v0-3-5-audit-and-marketing-site-publication.md) | 3 open |
-| Phase 43 | [v0.3.6 raster export reliability release](tasks/phase-43-v0-3-6-raster-export-reliability-release.md) | 1 open |
+| Phase 43 | [v0.3.6 raster export reliability release](tasks/phase-43-raster-export-reliability-release.md) | 1 open |
 | Phase 44 | [interaction regressions and collapsed Tools rail](tasks/phase-44-interaction-regressions-and-collapsed-tools-rail.md) | 6 open |
 | Phase 45 | [v0.3.7 cross-platform review release](tasks/phase-45-v0-3-7-cross-platform-review-release.md) | 2 open |
 | Phase 46 | [documentation map and visual workflow evidence](tasks/phase-46-documentation-map-and-visual-workflow-evidence.md) | 6 open |
@@ -74,6 +72,8 @@ Each active phase lives in its own file under the [tasks folder](tasks/README.md
 | Phase 52 | [documentation sanitizer maintenance](tasks/phase-52-documentation-sanitizer-maintenance.md) | 1 open |
 | Phase 53 | [unresolved product interaction complaints (2026-11-28)](tasks/phase-53-unresolved-product-interaction-complaints.md) | 6 open |
 | Phase 54 | [interaction polish, themes, export & AI intelligence (2026-11-30)](tasks/phase-54-interaction-polish-themes-export-ai-intelligence.md) | blocked |
+| **Phase 55** | [Consolidated app, technical-debt reduction and legacy donor integration](tasks/phase-55-consolidated-app-and-legacy-donor-integration.md) | proposed |
 | Reference | [Carried over from ROADMAP.md (unchecked there, tracked here)](tasks/carried-over-from-roadmap-md-unchecked-there-tracked-here.md) | blocked |
 | Reference | [Completed in the 2026-11-25 GUI / architecture pass](tasks/completed-in-the-2026-11-25-gui-architecture-pass.md) | done |
 | Reference | [Open GUI defects found by the 2026-11-25 review](tasks/open-gui-defects-found-by-the-2026-11-25-review.md) | done |
+
